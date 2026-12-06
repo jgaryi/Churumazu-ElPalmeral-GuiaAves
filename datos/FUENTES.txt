@@ -1,0 +1,331 @@
+Bosque de Churumazu y El Palmeral · Fuentes del inventario
+
+Datos locales: archivo review_results.csv entregado por el proyecto. Se incluyeron únicamente filas con decision = confirmed. La identificación se tomó de target_species; reported_species está vacío en el archivo recibido. Se respetaron las fechas locales del archivo y las nueve coordenadas UTM provistas.
+
+Instalación de una grabadora AudioMoth. Foto: Ecosonus. Archivo: bosques/instalacion-audiomoth.webp.
+Fotografía del propietario del Bosque de Churumazú, de la propietaria de El Palmeral y de los cofundadores de Ecosonus, facilitada por el proyecto. Archivo: bosques/equipo-churumazu-palmeral.webp.
+Sonograma del saltador de garganta anteada (Saltator maximus), calculado a partir de los segundos 1 a 9 de la grabación de referencia XC989975, de Ecuador. Autor de la grabación: Edoardo. https://xeno-canto.org/989975 · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ . Archivos: bosques/sonograma-saltador.webp y bosques/sonograma-saltador-movil.webp.
+
+Nombres y familias: eBird/Clements v2026. Extracción: 3 de diciembre de 2026.
+La API de eBird marcó 2026.0 como versión vigente: https://api.ebird.org/v2/ref/taxonomy/versions
+Los nombres comunes en español siguen la opción «Español (Perú)», y los ingleses el inglés predeterminado de eBird. Se conservan las mayúsculas y los acentos de la fuente. El nombre de familia es científico.
+API de eBird, español (Perú): https://api.ebird.org/v2/ref/taxonomy/ebird?fmt=csv&locale=es_PE
+API de eBird, inglés: https://api.ebird.org/v2/ref/taxonomy/ebird?fmt=csv&locale=en
+Descripción de nombres en español (Perú): https://support.ebird.org/es/support/solutions/articles/48000804865
+Referencia: Clements, J. F., et al. (2026). The eBird/Clements checklist of Birds of the World: v2026. https://www.birds.cornell.edu/clementschecklist/download/
+Los 161 nombres científicos originales tienen correspondencia exacta con una sola especie de la taxonomía (categoría «species»); no se aplicaron sinónimos ni fusiones. Se usó el código de especie oficial para los enlaces de eBird. Los nombres comunes y las fichas de eBird son referencias; la evidencia local procede de las revisiones confirmadas del proyecto.
+Excepción de idioma y alcance: para Ocreatus underwoodii la API con locale=es_PE devuelve el nombre en inglés. Se tomó «Colibrí de raquetas faldiblanco» de la API con locale=es (español general) para la referencia eBird. La lista peruana de Plenge y la guía Aves de Perú registran en sentido amplio «Colibrí Cola de Raqueta» (https://avesdeperu.org/trochilidae/colibri-cola-de-raqueta-ocreatus-underwoodii/). eBird separó ese complejo en 2022: https://science.ebird.org/es/use-ebird-data/the-ebird-taxonomy/2022-ebird-taxonomy-update . El archivo CSV no indica la autoridad taxonómica. Se conserva el binomio y se recomienda revisar el concepto de campo antes de dar por equivalente el registro con la especie restringida.
+Los nombres en alemán y chino simplificado provienen de la misma taxonomía de eBird (locale=de y locale=zh_SIM); cada registro se cotejó contra binomio y código eBird de las fichas.
+Alemán: https://api.ebird.org/v2/ref/taxonomy/ebird?fmt=csv&locale=de
+Chino simplificado: https://api.ebird.org/v2/ref/taxonomy/ebird?fmt=csv&locale=zh_SIM
+En alemán hay una excepción: la API devolvió el inglés para Troglodytes musculus; «Südlicher Hauszaunkönig» procede de Avibase, ficha del taxón A41F13600803FC13: https://avibase.bsc-eoc.org/species.jsp?avibaseid=A41F13600803FC13&lang=EN .
+
+Hábitat y alimentación de las aves
+
+Tobias, J. A., Sheard, C., Pigot, A. L., et al. (2022). AVONET: morphological, ecological and geographical data for all birds. Ecology Letters 25, 581–597.
+Artículo: https://doi.org/10.1111/ele.13898
+Datos, versión 7: https://doi.org/10.6084/m9.figshare.16586228.v7
+Licencia de los datos: Creative Commons Atribución 4.0 Internacional. https://creativecommons.org/licenses/by/4.0/
+Licencia comprobada en el registro del DOI: https://api.datacite.org/dois/10.6084/m9.figshare.16586228.v7
+Consulta y selección: 3 de diciembre de 2026.
+
+Se seleccionaron dos columnas de ELEData.zip → TraitData/AVONET2_eBird.xlsx → hoja AVONET2_eBird, a partir del nombre científico exacto en Species2 y de las especies con decisión confirmed en el archivo de revisión. La ficha muestra una adaptación en español u otro idioma de las categorías originales (habitat = Habitat, dieta = Trophic.Niche). Se preservan en rasgos.json las etiquetas originales en minúsculas.
+
+Interpretación. Habitat es el ambiente principal de la especie según la literatura, condensado en una clase global. Forest designa bosque generalmente alto y de dosel cerrado. Woodland incluye arboledas más abiertas y bordes de bosque. Shrubland corresponde a matorral, grassland a pastizal, riverine a ríos y arroyos, wetland a humedales y human modified a ambientes transformados por el ser humano.
+
+Trophic.Niche clasifica la dieta general. Las categorías especializadas corresponden a recursos que aportan al menos un 60 % de la alimentación según la definición de AVONET. Frugivore indica frutos, granivore semillas o nueces, nectarivore néctar, invertivore invertebrados terrestres, vertivore vertebrados terrestres, aquatic predator presas animales acuáticas y scavenger carroña o desechos. Omnivore agrupa dietas mixtas. La dieta y el hábitat pueden variar a través de la distribución y del ciclo vital. Los rasgos provienen de bibliografía global, mientras que las confirmaciones acústicas corresponden al proyecto.
+
+Cobertura. 157 de las 161 especies de la entrega inicial. Nesotriccus murinus, Troglodytes musculus y Tyranniscus cinereiceps carecen de coincidencia exacta en esa tabla. Ocreatus underwoodii se omitió por el cambio de alcance del nombre en diferentes tratamientos taxonómicos. Para nuevas especies, se pueden dejar los rasgos vacíos hasta contar con una fuente verificada.
+
+Relieve local y cartografía de referencia
+
+relieve.webp es un mapa preparado para este inventario a partir de un modelo de elevación y datos vectoriales. La forma del relieve y las curvas a intervalos de 100 m se derivan de Terrain Tiles (Mapzen), consultado el 3 de diciembre de 2026. Datos globales SRTM y GMTED2010 por cortesía del U.S. Geological Survey. La coloración y el sombreado se elaboraron para esta guía.
+https://registry.opendata.aws/terrain-tiles/
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+
+Caminos, cursos de agua y topónimos © colaboradores de OpenStreetMap. Datos bajo Open Database License (ODbL) 1.0. La imagen incorpora una representación cartográfica de los datos públicos. Recorte consultado: -75.57,-10.69,-75.37,-10.52 (oeste, sur, este, norte). La capa de calles en línea usa las teselas estándar de OpenStreetMap con atribución en el mapa.
+https://www.openstreetmap.org/copyright
+https://api.openstreetmap.org/api/0.6/map?bbox=-75.57,-10.69,-75.37,-10.52
+
+Las coordenadas de puntos provienen del proyecto. Se conservaron las UTM originales. Para convertirlas a longitud y latitud se asumió WGS 84, UTM zona 18, hemisferio sur (EPSG:32718 a EPSG:4326). La letra L indica la banda de latitud.
+https://epsg.io/32718
+
+Fotografías, ilustración y audios de referencia
+La selección vigente de audio para la escucha está en datos/audios-calidad.js. Cada ficha muestra la calidad publicada por xeno-canto, la autoría, el lugar, la licencia y el enlace a la grabación. Las referencias se priorizaron de A a E y se verificó la disponibilidad del audio. Los créditos de los MP3 de la entrega inicial figuran a continuación con sus nombres de archivo. Las fotografías de ambos bosques fueron facilitadas por el proyecto.
+Cyphorhinus thoracicus se ilustra con la lámina histórica de J. Werner (Tschudi, 1845–1846, lámina 16, figura 1), en dominio público. Se convirtió a WebP. La fuente por especie está al final.
+Las fotografías se optimizaron a formato WebP. En la portada social, la foto de Trogon personatus (Thibaud Aronson) se recortó a 1200 × 630 y se convirtió a JPEG. Cada fotografía se distribuye con su licencia individual. Las grabaciones se seleccionaron con los metadatos de xeno-canto (Xeno-canto - Bird sounds from around the world with annotations, archivo Darwin Core, 26 de febrero de 2026, https://tryout.nlbif.nl/resource?r=xc_bird_annotations2). Conservan la licencia individual indicada. La presentación de un recurso de referencia no identifica el lugar de la fotografía o grabación como un punto del proyecto. Fuentes y enlaces consultados en diciembre de 2026.
+
+Adelomyia melanogenys · foto · fotos/adelomyia-melanogenys.webp · Esteban Poveda · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/201387042
+Aglaiocercus kingii · foto · fotos/aglaiocercus-kingii.webp · Christoph Moning · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/104842560
+Amazona mercenarius · foto · fotos/amazona-mercenarius.webp · David F. Belmonte · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/497096395
+Amazona mercenarius · audio · audio/XC250470.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250470
+Amazona ochrocephala · foto · fotos/amazona-ochrocephala.webp · Jackie Riley · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/345000651
+Anabacerthia striaticollis · foto · fotos/anabacerthia-striaticollis.webp · tomas_kay · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/760186356
+Anabacerthia striaticollis · audio · audio/XC250475.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250475
+Anisognathus somptuosus · foto · fotos/anisognathus-somptuosus.webp · Christoph Moning · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/240983776
+Anisognathus somptuosus · audio · audio/XC250484.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250484
+Anthracothorax nigricollis · foto · fotos/anthracothorax-nigricollis.webp · graciela arballo · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/468129910
+Aramides cajaneus · foto · fotos/aramides-cajaneus.webp · no rights reserved · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/ · https://www.inaturalist.org/photos/534485293
+Aramides cajaneus · audio · audio/XC1043654.mp3 · René Fernando Bilbao · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/1043654
+Arremon brunneinucha · foto · fotos/arremon-brunneinucha.webp · Carlos Torrente · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/6485254
+Arremon brunneinucha · audio · audio/XC856965.mp3 · Gonzalo Nazati · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/856965
+Asemospiza obscura · foto · fotos/asemospiza-obscura.webp · Alan demian benadia · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/42256986
+Asemospiza obscura · audio · audio/XC251633.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251633
+Atlapetes tricolor · foto · fotos/atlapetes-tricolor.webp · David F. Belmonte · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/336984221
+Aulacorhynchus albivitta · foto · fotos/aulacorhynchus-albivitta.webp · Paul Hoekman · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/570794868
+Aulacorhynchus coeruleicinctis · foto · fotos/aulacorhynchus-coeruleicinctis.webp · Thibaud Aronson · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://www.inaturalist.org/photos/107076737
+Basileuterus tristriatus · foto · fotos/basileuterus-tristriatus.webp · Esteban Poveda · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/109670856
+Basileuterus tristriatus · audio · audio/XC250541.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250541
+Boissonneaua matthewsii · foto · fotos/boissonneaua-matthewsii.webp · David F. Belmonte · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/350321322
+Cathartes aura · foto · fotos/cathartes-aura.webp · Seig · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/52277010
+Catharus fuscater · foto · fotos/catharus-fuscater.webp · Newt Wheeler · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/589762774
+Catharus fuscater · audio · audio/XC250598.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250598
+Catharus ustulatus · foto · fotos/catharus-ustulatus.webp · no rights reserved · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/ · https://www.inaturalist.org/photos/137845507
+Catharus ustulatus · audio · audio/XC250602.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250602
+Cercomacroides nigrescens · foto · fotos/cercomacroides-nigrescens.webp · Renato Moraes · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/321901680
+Cercomacroides nigrescens · audio · audio/XC147758.mp3 · Niels Krabbe · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/ · https://xeno-canto.org/147758
+Chamaepetes goudotii · foto · fotos/chamaepetes-goudotii.webp · Christoph Moning · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/238606922
+Chionomesa lactea · foto · fotos/chionomesa-lactea.webp · Christoph Moning · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/330283348
+Chlorophonia cyanea · foto · fotos/chlorophonia-cyanea.webp · Enéas V. Gouvêa Junior · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://www.inaturalist.org/photos/488531997
+Chlorophonia cyanea · audio · audio/XC250630.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250630
+Chlorophonia cyanocephala · foto · fotos/chlorophonia-cyanocephala.webp · Lindolfo Souto · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/607270551
+Chlorophonia cyanocephala · audio · audio/XC242599.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/242599
+Chloropipo unicolor · foto · fotos/chloropipo-unicolor.webp · Thibaud Aronson · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://www.inaturalist.org/photos/583312262
+Chloropipo unicolor · audio · audio/XC249846.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/249846
+Chlorospingus flavigularis · foto · fotos/chlorospingus-flavigularis.webp · Esteban Poveda · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/111061110
+Chlorospingus flavigularis · audio · audio/XC250640.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250640
+Chlorospingus flavopectus · foto · fotos/chlorospingus-flavopectus.webp · Kevin Brix · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://www.inaturalist.org/photos/478683155
+Chlorospingus flavopectus · audio · audio/XC250643.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250643
+Chlorospingus parvirostris · foto · fotos/chlorospingus-parvirostris.webp · Esteban Poveda · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/109671205
+Chlorospingus parvirostris · audio · audio/XC250645.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250645
+Chondrohierax uncinatus · foto · fotos/chondrohierax-uncinatus.webp · John G. Phillips · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/251002318
+Chroicocephalus serranus · foto · fotos/chroicocephalus-serranus.webp · Esteban Poveda · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/173548320
+Chroicocephalus serranus · audio · audio/XC251039.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251039
+Cissopis leverianus · foto · fotos/cissopis-leverianus.webp · Esteban Poveda · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/111057418
+Cissopis leverianus · audio · audio/XC242423.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/242423
+Coeligena coeligena · foto · fotos/coeligena-coeligena.webp · Dan Vickers · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/477441522
+Coereba flaveola · foto · fotos/coereba-flaveola.webp · Leon-bojarczuk - Flickr page · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0 · https://commons.wikimedia.org/wiki/File:Bananaquits.jpg
+Coereba flaveola · audio · audio/XC250687.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250687
+Colaptes rivolii · foto · fotos/colaptes-rivolii.webp · Frank Dietze · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/461931949
+Colaptes rivolii · audio · audio/XC250690.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250690
+Colaptes rubiginosus · foto · fotos/colaptes-rubiginosus.webp · Derek Spencer · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/468477646
+Colaptes rubiginosus · audio · audio/XC250692.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250692
+Colibri coruscans · foto · fotos/colibri-coruscans.webp · Esteban Poveda · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/172797541
+Colibri coruscans · audio · audio/XC666151.mp3 · aves_SDA_Bogota · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://xeno-canto.org/666151
+Colibri cyanotus · foto · fotos/colibri-cyanotus.webp · Annika Lindqvist · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/2383409
+Colibri cyanotus · audio · audio/XC250701.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250701
+Colibri delphinae · foto · fotos/colibri-delphinae.webp · Jay Pruett · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/271461415
+Colibri delphinae · audio · audio/XC250698.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250698
+Contopus fumigatus · foto · fotos/contopus-fumigatus.webp · Attila Oláh · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/294005007
+Contopus fumigatus · audio · audio/XC250718.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250718
+Contopus sordidulus · foto · fotos/contopus-sordidulus.webp · Jason Alexander · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/454113844
+Contopus sordidulus · audio · audio/XC250722.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250722
+Contopus virens · foto · fotos/contopus-virens.webp · Whitney Mattila · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/21177779
+Contopus virens · audio · audio/XC86752.mp3 · Jonathon Jongsma · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/ · https://xeno-canto.org/86752
+Cranioleuca curtata · foto · fotos/cranioleuca-curtata.webp · GERMAN LEONEL SARMIENTO CRUZ · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/26714244
+Cranioleuca curtata · audio · audio/XC250725.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250725
+Crypturellus cinereus · foto · fotos/crypturellus-cinereus.webp · no rights reserved · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/ · https://www.inaturalist.org/photos/591902695
+Crypturellus cinereus · audio · audio/XC250734.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250734
+Crypturellus obsoletus · foto · fotos/crypturellus-obsoletus.webp · Miguel · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://www.inaturalist.org/photos/716834014
+Crypturellus obsoletus · audio · audio/XC249898.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/249898
+Cyanocorax violaceus · foto · fotos/cyanocorax-violaceus.webp · Esteban Poveda · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/100546451
+Cyanocorax violaceus · audio · audio/XC250742.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250742
+Cyanocorax yncas · foto · fotos/cyanocorax-yncas.webp · Esteban Poveda · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/111061806
+Cyanocorax yncas · audio · audio/XC250745.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250745
+Cyclarhis gujanensis · foto · fotos/cyclarhis-gujanensis.webp · Lucila Trussi · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/726374615
+Cyclarhis gujanensis · audio · audio/XC250751.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250751
+Cyphorhinus thoracicus · foto · fotos/cyphorhinus-thoracicus.webp · J. Werner · Public Domain · https://creativecommons.org/publicdomain/mark/1.0/ · https://commons.wikimedia.org/wiki/File:Cyphorhinus_thoracicus_Tschudi_1846.png
+Cyphorhinus thoracicus · audio · audio/XC250761.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250761
+Diglossa caerulescens · foto · fotos/diglossa-caerulescens.webp · no rights reserved · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/ · https://www.inaturalist.org/photos/655542806
+Diglossa caerulescens · audio · audio/XC242544.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/242544
+Diglossa cyanea · foto · fotos/diglossa-cyanea.webp · Esteban Poveda · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/167815151
+Diglossa cyanea · audio · audio/XC250774.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250774
+Diglossa glauca · foto · fotos/diglossa-glauca.webp · John G. Phillips · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/60694504
+Diglossa glauca · audio · audio/XC250781.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250781
+Diglossa mystacalis · foto · fotos/diglossa-mystacalis.webp · Tim · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/340286363
+Diglossa sittoides · foto · fotos/diglossa-sittoides.webp · no rights reserved · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/ · https://www.inaturalist.org/photos/59784857
+Diglossa sittoides · audio · audio/XC242569.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/242569
+Dryocopus lineatus · foto · fotos/dryocopus-lineatus.webp · Juan Rey · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/62703204
+Dysithamnus mentalis · foto · fotos/dysithamnus-mentalis.webp · tomas_kay · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/413289213
+Dysithamnus mentalis · audio · audio/XC250807.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250807
+Elaenia albiceps · foto · fotos/elaenia-albiceps.webp · Tomás Román de la Fuente · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/180484620
+Elaenia albiceps · audio · audio/XC250320.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250320
+Elaenia chiriquensis · foto · fotos/elaenia-chiriquensis.webp · no rights reserved · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/ · https://www.inaturalist.org/photos/30057530
+Elaenia chiriquensis · audio · audio/XC246362.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/246362
+Elaenia pallatangae · foto · fotos/elaenia-pallatangae.webp · Esteban Poveda · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/172795532
+Elaenia pallatangae · audio · audio/XC250813.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250813
+Elliotomyia chionogaster · foto · fotos/elliotomyia-chionogaster.webp · Dan MacNeal · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/26824008
+Empidonax alnorum · foto · fotos/empidonax-alnorum.webp · GERMAN LEONEL SARMIENTO CRUZ · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/16158047
+Empidonax alnorum · audio · audio/XC78890.mp3 · Jonathon Jongsma · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/ · https://xeno-canto.org/78890
+Entomodestes leucotis · foto · fotos/entomodestes-leucotis.webp · David F. Belmonte · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/429732382
+Eubucco versicolor · foto · fotos/eubucco-versicolor.webp · capacoscar · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/547807389
+Euphonia chlorotica · foto · fotos/euphonia-chlorotica.webp · Thibaud Aronson · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://www.inaturalist.org/photos/114805174
+Euphonia laniirostris · foto · fotos/euphonia-laniirostris.webp · Aitor · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/25305352
+Euphonia laniirostris · audio · audio/XC242617.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/242617
+Grallaria capitalis · foto · fotos/grallaria-capitalis.webp · Thibaud Aronson · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://www.inaturalist.org/photos/107076641
+Heliodoxa rubinoides · foto · fotos/heliodoxa-rubinoides.webp · Bill Levine · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/358695749
+Heliodoxa rubinoides · audio · audio/XC250932.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250932
+Henicorhina leucophrys · foto · fotos/henicorhina-leucophrys.webp · Miguel · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://www.inaturalist.org/photos/460024586
+Henicorhina leucophrys · audio · audio/XC250964.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250964
+Herpsilochmus motacilloides · foto · fotos/herpsilochmus-motacilloides.webp · Thibaud Aronson · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://www.inaturalist.org/photos/670441317
+Hylophilus olivaceus · foto · fotos/hylophilus-olivaceus.webp · Thibaud Aronson · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://www.inaturalist.org/photos/73655445
+Hylophilus olivaceus · audio · audio/XC242796.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/242796
+Ibycter americanus · foto · fotos/ibycter-americanus.webp · Jo Roberts · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/578031642
+Ibycter americanus · audio · audio/XC513592.mp3 · Oliver Komar · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/513592
+Iridophanes pulcherrimus · foto · fotos/iridophanes-pulcherrimus.webp · Norma Malinowski · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/27502386
+Iridosornis analis · foto · fotos/iridosornis-analis.webp · Thibaud Aronson · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://www.inaturalist.org/photos/75659406
+Iridosornis analis · audio · audio/XC251025.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251025
+Lepidocolaptes lacrymiger · foto · fotos/lepidocolaptes-lacrymiger.webp · Esteban Poveda · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/416242628
+Lepidocolaptes lacrymiger · audio · audio/XC251047.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251047
+Leptotila verreauxi · foto · fotos/leptotila-verreauxi.webp · Francis Pérez · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/306009964
+Leptotila verreauxi · audio · audio/XC112747.mp3 · Niels Krabbe · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/ · https://xeno-canto.org/112747
+Lochmias nematura · foto · fotos/lochmias-nematura.webp · David F. Belmonte · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/446377319
+Lochmias nematura · audio · audio/XC251069.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251069
+Lophotriccus pileatus · foto · fotos/lophotriccus-pileatus.webp · Roger A. Morales-Flores · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/186495179
+Lophotriccus pileatus · audio · audio/XC251070.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251070
+Malacoptila fulvogularis · foto · fotos/malacoptila-fulvogularis.webp · Thibaud Aronson · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://www.inaturalist.org/photos/71083526
+Malacoptila fulvogularis · audio · audio/XC251073.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251073
+Megascops ingens · foto · fotos/megascops-ingens.webp · David F. Belmonte · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/474212246
+Megascops ingens · audio · audio/XC251093.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251093
+Mionectes striaticollis · foto · fotos/mionectes-striaticollis.webp · Luis G Restrepo · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/475038537
+Mionectes striaticollis · audio · audio/XC251135.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251135
+Momotus aequatorialis · foto · fotos/momotus-aequatorialis.webp · Daniel Hincapie · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/138247480
+Myiarchus tuberculifer · foto · fotos/myiarchus-tuberculifer.webp · avocat · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/479355727
+Myiarchus tuberculifer · audio · audio/XC251156.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251156
+Myioborus melanocephalus · foto · fotos/myioborus-melanocephalus.webp · Claude Kolwelter · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/341915971
+Myioborus melanocephalus · audio · audio/XC251158.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251158
+Myioborus miniatus · foto · fotos/myioborus-miniatus.webp · no rights reserved · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/ · https://www.inaturalist.org/photos/418319494
+Myioborus miniatus · audio · audio/XC251164.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251164
+Myiodynastes chrysocephalus · foto · fotos/myiodynastes-chrysocephalus.webp · Pirataber · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/59898705
+Myiodynastes chrysocephalus · audio · audio/XC250193.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250193
+Myiodynastes maculatus · foto · fotos/myiodynastes-maculatus.webp · Wallace Carneiro Almeida · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/744810892
+Myiodynastes maculatus · audio · audio/XC250355.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250355
+Myiothlypis coronata · foto · fotos/myiothlypis-coronata.webp · Rob Foster · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/351823544
+Myiothlypis coronata · audio · audio/XC251196.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251196
+Myiothlypis luteoviridis · foto · fotos/myiothlypis-luteoviridis.webp · Cullen Hanks · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/108445363
+Myiothlypis luteoviridis · audio · audio/XC251199.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251199
+Myiothlypis signata · foto · fotos/myiothlypis-signata.webp · David F. Belmonte · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/583996389
+Myiozetetes similis · foto · fotos/myiozetetes-similis.webp · Ricard Busquets Reverte · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/211126293
+Myiozetetes similis · audio · audio/XC250166.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250166
+Nesotriccus murinus · foto · fotos/nesotriccus-murinus.webp · no rights reserved · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/ · https://www.inaturalist.org/photos/436555399
+Nyctibius griseus · foto · fotos/nyctibius-griseus.webp · Bill Levine · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/358230377
+Nyctibius griseus · audio · audio/XC251264.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251264
+Nyctidromus albicollis · foto · fotos/nyctidromus-albicollis.webp · Helio Lourencini · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/93030297
+Nyctidromus albicollis · audio · audio/XC251270.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251270
+Ortalis guttata · foto · fotos/ortalis-guttata.webp · Vincent A. Vos · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/220537501
+Ortalis guttata · audio · audio/XC251286.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251286
+Pachyramphus versicolor · foto · fotos/pachyramphus-versicolor.webp · no rights reserved · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/ · https://www.inaturalist.org/photos/460043578
+Pachyramphus versicolor · audio · audio/XC251301.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251301
+Pardirallus nigricans · foto · fotos/pardirallus-nigricans.webp · Gustavo Cattivelli Caruso · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/504920502
+Patagioenas fasciata · foto · fotos/patagioenas-fasciata.webp · Kristiina Hurme · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/7029758
+Patagioenas plumbea · foto · fotos/patagioenas-plumbea.webp · David Rankin · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/149995970
+Patagioenas plumbea · audio · audio/XC251309.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251309
+Patagioenas subvinacea · foto · fotos/patagioenas-subvinacea.webp · Esteban Poveda · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/114354642
+Patagioenas subvinacea · audio · audio/XC251311.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251311
+Phaethornis guy · foto · fotos/phaethornis-guy.webp · Guy Babineau · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/255718483
+Phaethornis guy · audio · audio/XC251326.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251326
+Pharomachrus auriceps · foto · fotos/pharomachrus-auriceps.webp · Manuel Vicente Miranda del Solar · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/334465291
+Pheucticus chrysogaster · foto · fotos/pheucticus-chrysogaster.webp · Esteban Poveda · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/169932052
+Pheucticus chrysogaster · audio · audio/XC242928.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/242928
+Pheugopedius coraya · foto · fotos/pheugopedius-coraya.webp · no rights reserved · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/ · https://www.inaturalist.org/photos/402005004
+Pheugopedius coraya · audio · audio/XC251338.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251338
+Phylloscartes ventralis · foto · fotos/phylloscartes-ventralis.webp · Mariano Cosentino · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/548396035
+Piaya cayana · foto · fotos/piaya-cayana.webp · no rights reserved · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/ · https://www.inaturalist.org/photos/405214478
+Pionus tumultuosus · foto · fotos/pionus-tumultuosus.webp · Dan Riley · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/107118895
+Piranga flava · foto · fotos/piranga-flava.webp · danygl · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/58727053
+Piranga leucoptera · foto · fotos/piranga-leucoptera.webp · avocat · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/479330280
+Piranga leucoptera · audio · audio/XC242979.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/242979
+Piranga rubra · foto · fotos/piranga-rubra.webp · no rights reserved · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/ · https://www.inaturalist.org/photos/653294587
+Piranga rubra · audio · audio/XC242982.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/242982
+Premnoplex brunnescens · foto · fotos/premnoplex-brunnescens.webp · no rights reserved · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/ · https://www.inaturalist.org/photos/561144161
+Premnoplex brunnescens · audio · audio/XC251412.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251412
+Psarocolius angustifrons · foto · fotos/psarocolius-angustifrons.webp · Esteban Poveda · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/114352478
+Psarocolius angustifrons · audio · audio/XC857009.mp3 · Gonzalo Nazati · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/857009
+Psarocolius atrovirens · foto · fotos/psarocolius-atrovirens.webp · Claude Kolwelter · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/342414474
+Pseudocolaptes boissonneautii · foto · fotos/pseudocolaptes-boissonneautii.webp · Thibaud Aronson · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://www.inaturalist.org/photos/68808554
+Pseudocolaptes boissonneautii · audio · audio/XC251425.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251425
+Pseudotriccus ruficeps · foto · fotos/pseudotriccus-ruficeps.webp · Christoph Moning · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/104811521
+Pseudotriccus ruficeps · audio · audio/XC251427.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251427
+Psittacara leucophthalmus · foto · fotos/psittacara-leucophthalmus.webp · Gonzalo Romero · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/607795751
+Psittacara leucophthalmus · audio · audio/XC251438.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251438
+Psittacara mitratus · foto · fotos/psittacara-mitratus.webp · James M. Maley · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/63107606
+Pulsatrix melanota · foto · fotos/pulsatrix-melanota.webp · Sebastian Doak · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/589667216
+Pulsatrix melanota · audio · audio/XC251444.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251444
+Pygochelidon cyanoleuca · foto · fotos/pygochelidon-cyanoleuca.webp · Ryan F. Mandelbaum · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/549070609
+Pygochelidon cyanoleuca · audio · audio/XC242902.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/242902
+Pyrrhomyias cinnamomeus · foto · fotos/pyrrhomyias-cinnamomeus.webp · Zac Peterson · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/228115271
+Pyrrhomyias cinnamomeus · audio · audio/XC251451.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251451
+Ramphocelus carbo · foto · fotos/ramphocelus-carbo.webp · Esteban Poveda · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/114358486
+Ramphocelus carbo · audio · audio/XC243031.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/243031
+Rupornis magnirostris · foto · fotos/rupornis-magnirostris.webp · no rights reserved · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/ · https://www.inaturalist.org/photos/70091993
+Rupornis magnirostris · audio · audio/XC353868.mp3 · Diego Cueva · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/353868
+Saltator coerulescens · foto · fotos/saltator-coerulescens.webp · Luciano Massa · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/59691986
+Saltator coerulescens · audio · audio/XC243057.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/243057
+Saltator maximus · foto · fotos/saltator-maximus.webp · Esteban Poveda · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/100827546
+Saltator maximus · audio · audio/XC989975.mp3 · Edoardo · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://xeno-canto.org/989975
+Scytalopus atratus · foto · fotos/scytalopus-atratus.webp · Christoph Moning · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/168095436
+Scytalopus atratus · audio · audio/XC251499.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251499
+Scytalopus femoralis · foto · fotos/scytalopus-femoralis.webp · Zieger M · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0 · https://commons.wikimedia.org/wiki/File:Rufous-vented_Tapaculo_P1017865_DxO8.jpg
+Setophaga pitiayumi · foto · fotos/setophaga-pitiayumi.webp · MarvalPhotography19 · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/465541370
+Setophaga pitiayumi · audio · audio/XC243096.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/243096
+Sittasomus griseicapillus · foto · fotos/sittasomus-griseicapillus.webp · Gaspar · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/513753763
+Sittasomus griseicapillus · audio · audio/XC250231.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250231
+Sphenopsis frontalis · foto · fotos/sphenopsis-frontalis.webp · Aitor · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/318343273
+Spinus magellanicus · foto · fotos/spinus-magellanicus.webp · Esteban Poveda · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/177277424
+Spinus magellanicus · audio · audio/XC251554.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251554
+Spizaetus tyrannus · foto · fotos/spizaetus-tyrannus.webp · Leonardo Breder Passalacqua · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://www.inaturalist.org/photos/540438349
+Spizaetus tyrannus · audio · audio/XC251555.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251555
+Sporathraupis cyanocephala · foto · fotos/sporathraupis-cyanocephala.webp · Sean Vanderluit · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/243592549
+Sporathraupis cyanocephala · audio · audio/XC251622.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251622
+Stelgidopteryx ruficollis · foto · fotos/stelgidopteryx-ruficollis.webp · Donald Davesne · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/663372193
+Stilpnia cyanicollis · foto · fotos/stilpnia-cyanicollis.webp · Esteban Poveda · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/416267955
+Stilpnia cyanicollis · audio · audio/XC243145.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/243145
+Synallaxis azarae · foto · fotos/synallaxis-azarae.webp · Thibaud Aronson · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://www.inaturalist.org/photos/76608368
+Synallaxis azarae · audio · audio/XC250294.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250294
+Synallaxis gujanensis · foto · fotos/synallaxis-gujanensis.webp · no rights reserved · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/ · https://www.inaturalist.org/photos/210236150
+Synallaxis gujanensis · audio · audio/XC248762.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/248762
+Syndactyla rufosuperciliata · foto · fotos/syndactyla-rufosuperciliata.webp · Gonzalo Romero · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/475078659
+Syndactyla rufosuperciliata · audio · audio/XC250241.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250241
+Tachycineta albiventer · foto · fotos/tachycineta-albiventer.webp · Christoph Moning · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/160619092
+Tachycineta albiventer · audio · audio/XC243135.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/243135
+Tangara nigroviridis · foto · fotos/tangara-nigroviridis.webp · Paul Hoekman · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/595739188
+Tangara nigroviridis · audio · audio/XC251593.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251593
+Tangara parzudakii · foto · fotos/tangara-parzudakii.webp · Thibaud Aronson · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://www.inaturalist.org/photos/67138727
+Tersina viridis · foto · fotos/tersina-viridis.webp · Guillermo Debandi · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/197935350
+Thamnophilus caerulescens · foto · fotos/thamnophilus-caerulescens.webp · no rights reserved · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/ · https://www.inaturalist.org/photos/208462187
+Thamnophilus palliatus · foto · fotos/thamnophilus-palliatus.webp · Bruno Siqueira · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/366400726
+Thraupis episcopus · foto · fotos/thraupis-episcopus.webp · Esteban Poveda · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/170988577
+Thraupis episcopus · audio · audio/XC243187.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/243187
+Thraupis palmarum · foto · fotos/thraupis-palmarum.webp · Catalina Ayala · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/486691459
+Thraupis palmarum · audio · audio/XC243188.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/243188
+Todirostrum cinereum · foto · fotos/todirostrum-cinereum.webp · no rights reserved · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/ · https://www.inaturalist.org/photos/424304765
+Todirostrum cinereum · audio · audio/XC251640.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251640
+Tolmomyias sulphurescens · foto · fotos/tolmomyias-sulphurescens.webp · Andrea Gantzer · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/247017924
+Tolmomyias sulphurescens · audio · audio/XC250352.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250352
+Trichothraupis melanops · foto · fotos/trichothraupis-melanops.webp · Tom Field · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/588786989
+Troglodytes musculus · foto · fotos/troglodytes-musculus.webp · RAP · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/39125096
+Troglodytes solstitialis · foto · fotos/troglodytes-solstitialis.webp · Gabriel Reinoso Franchino · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/463203403
+Troglodytes solstitialis · audio · audio/XC251663.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251663
+Trogon personatus · foto · fotos/trogon-personatus.webp · Thibaud Aronson · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://www.inaturalist.org/photos/70271967
+Trogon personatus · audio · audio/XC251678.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251678
+Turdus leucops · foto · fotos/turdus-leucops.webp · Thibaud Aronson · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://www.inaturalist.org/photos/215713051
+Turdus leucops · audio · audio/XC251708.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251708
+Turdus nigriceps · foto · fotos/turdus-nigriceps.webp · Gonzalo Martinez · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/137986327
+Turdus nigriceps · audio · audio/XC251719.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251719
+Tyranniscus cinereiceps · foto · fotos/tyranniscus-cinereiceps.webp · Cullen Hanks · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/188582072
+Tyrannus melancholicus · foto · fotos/tyrannus-melancholicus.webp · Gonzalo Romero · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/627348688
+Tyrannus melancholicus · audio · audio/XC251728.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251728
+Uropsalis lyra · foto · fotos/uropsalis-lyra.webp · hr_dragonfly · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/252934219
+Uropsalis lyra · audio · audio/XC251730.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251730
+Vanellus chilensis · foto · fotos/vanellus-chilensis.webp · Francisco V. Bezerra Neto · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://www.inaturalist.org/photos/473406155
+Vireo leucophrys · foto · fotos/vireo-leucophrys.webp · no rights reserved · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/ · https://www.inaturalist.org/photos/173356139
+Vireo leucophrys · audio · audio/XC251742.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251742
+Xenops rutilans · foto · fotos/xenops-rutilans.webp · Cecilia Fer Díaz · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/618253925
+Xenops rutilans · audio · audio/XC251766.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251766
+Xiphorhynchus triangularis · foto · fotos/xiphorhynchus-triangularis.webp · avocat · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/224914171
+Xiphorhynchus triangularis · audio · audio/XC251789.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251789
+Zentrygon frenata · foto · fotos/zentrygon-frenata.webp · Derek Spencer · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/469422522
+Zentrygon frenata · audio · audio/XC250869.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/250869
+Zimmerius viridiflavus · foto · fotos/zimmerius-viridiflavus.webp · Thibaud Aronson · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://www.inaturalist.org/photos/77136152
+Zonotrichia capensis · foto · fotos/zonotrichia-capensis.webp · Esteban Poveda · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://www.inaturalist.org/photos/112179431
+Zonotrichia capensis · audio · audio/XC251798.mp3 · Niels Krabbe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://xeno-canto.org/251798

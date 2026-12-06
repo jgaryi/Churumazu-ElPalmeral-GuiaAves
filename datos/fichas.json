@@ -1,0 +1,3630 @@
+{
+  "Adelomyia melanogenys": {
+    "de": "Schwarzohrkolibri",
+    "zh": "鳞斑蜂鸟",
+    "ebird": "https://ebird.org/species/spehum1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/adelomyia-melanogenys.webp",
+      "autor": "Esteban Poveda",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/201387042",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/67629",
+    "rasgos": {
+      "dieta": "nectarivore",
+      "habitat": "forest"
+    }
+  },
+  "Aglaiocercus kingii": {
+    "de": "Himmelssylphe",
+    "zh": "长尾蜂鸟",
+    "ebird": "https://ebird.org/species/lotsyl1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/aglaiocercus-kingii.webp",
+      "autor": "Christoph Moning",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/104842560",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/453702",
+    "rasgos": {
+      "dieta": "nectarivore",
+      "habitat": "forest"
+    }
+  },
+  "Amazona mercenarius": {
+    "de": "Soldatenamazone",
+    "zh": "鳞颈鹦哥",
+    "ebird": "https://ebird.org/species/scnpar1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/amazona-mercenarius.webp",
+      "autor": "David F. Belmonte",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/497096395",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250470.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250470",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/815679",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Amazona ochrocephala": {
+    "de": "Gelbscheitelamazone",
+    "zh": "黄冠鹦哥",
+    "ebird": "https://ebird.org/species/ywcpar?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/amazona-ochrocephala.webp",
+      "autor": "Jackie Riley",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/345000651",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/91562",
+    "rasgos": {
+      "dieta": "omnivore",
+      "habitat": "forest"
+    }
+  },
+  "Anabacerthia striaticollis": {
+    "de": "Weißbrillen-Blattspäher",
+    "zh": "高山拾叶雀",
+    "ebird": "https://ebird.org/species/mofgle1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/anabacerthia-striaticollis.webp",
+      "autor": "tomas_kay",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/760186356",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250475.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250475",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/682230",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Anisognathus somptuosus": {
+    "de": "Blauflügel-Bergtangare",
+    "zh": "蓝翅岭裸鼻雀",
+    "ebird": "https://ebird.org/species/bwmtan1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/anisognathus-somptuosus.webp",
+      "autor": "Christoph Moning",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/240983776",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250484.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250484",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/45775",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Anthracothorax nigricollis": {
+    "de": "Schwarzbrust-Mangokolibri",
+    "zh": "黑喉芒果蜂鸟",
+    "ebird": "https://ebird.org/species/bltman1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/anthracothorax-nigricollis.webp",
+      "autor": "graciela arballo",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/468129910",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/751226",
+    "rasgos": {
+      "dieta": "nectarivore",
+      "habitat": "shrubland"
+    }
+  },
+  "Aramides cajaneus": {
+    "de": "Cayenneralle",
+    "zh": "灰颈林秧鸡",
+    "ebird": "https://ebird.org/species/gycwor1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/aramides-cajaneus.webp",
+      "autor": "no rights reserved",
+      "licencia": "CC0 1.0",
+      "fuente": "https://www.inaturalist.org/photos/534485293",
+      "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC1043654.mp3",
+      "autor": "René Fernando Bilbao",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/1043654",
+      "origen": "Argentina"
+    },
+    "xc": "https://xeno-canto.org/73103",
+    "rasgos": {
+      "dieta": "aquatic predator",
+      "habitat": "forest"
+    }
+  },
+  "Arremon brunneinucha": {
+    "de": "Braunkopf-Buschammer",
+    "zh": "栗顶薮雀",
+    "ebird": "https://ebird.org/species/ccbfin?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/arremon-brunneinucha.webp",
+      "autor": "Carlos Torrente",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/6485254",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC856965.mp3",
+      "autor": "Gonzalo Nazati",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/856965",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/91958",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Asemospiza obscura": {
+    "de": "Braungimpeltangare",
+    "zh": "暗色草雀",
+    "ebird": "https://ebird.org/species/ducgra2?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/asemospiza-obscura.webp",
+      "autor": "Alan demian benadia",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/42256986",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251633.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251633",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/764125",
+    "rasgos": {
+      "dieta": "granivore",
+      "habitat": "shrubland"
+    }
+  },
+  "Atlapetes tricolor": {
+    "de": "Dreifarben-Buschammer",
+    "zh": "三色薮雀",
+    "ebird": "https://ebird.org/species/tribrf2?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/atlapetes-tricolor.webp",
+      "autor": "David F. Belmonte",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/336984221",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/88142",
+    "rasgos": {
+      "dieta": "omnivore",
+      "habitat": "forest"
+    }
+  },
+  "Aulacorhynchus albivitta": {
+    "de": "Weißkehlarassari",
+    "zh": "白喉巨嘴鸟",
+    "ebird": "https://ebird.org/species/souemt1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/aulacorhynchus-albivitta.webp",
+      "autor": "Paul Hoekman",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/570794868",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/98822",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Aulacorhynchus coeruleicinctis": {
+    "de": "Grauschnabelarassari",
+    "zh": "蓝斑巨嘴鸟",
+    "ebird": "https://ebird.org/species/blbtou1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/aulacorhynchus-coeruleicinctis.webp",
+      "autor": "Thibaud Aronson",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/107076737",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "xc": "https://xeno-canto.org/682122",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Basileuterus tristriatus": {
+    "de": "Dreistreifen-Waldsänger",
+    "zh": "三纹王森莺",
+    "ebird": "https://ebird.org/species/thswar1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/basileuterus-tristriatus.webp",
+      "autor": "Esteban Poveda",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/109670856",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250541.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250541",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/63185",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Boissonneaua matthewsii": {
+    "de": "Rotbauchkolibri",
+    "zh": "栗胸冕蜂鸟",
+    "ebird": "https://ebird.org/species/chbcor1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/boissonneaua-matthewsii.webp",
+      "autor": "David F. Belmonte",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/350321322",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/142401",
+    "rasgos": {
+      "dieta": "nectarivore",
+      "habitat": "forest"
+    }
+  },
+  "Cathartes aura": {
+    "de": "Truthahngeier",
+    "zh": "红头美洲鹫",
+    "ebird": "https://ebird.org/species/turvul?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/cathartes-aura.webp",
+      "autor": "Seig",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/52277010",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/16325",
+    "rasgos": {
+      "dieta": "scavenger",
+      "habitat": "human modified"
+    }
+  },
+  "Catharus fuscater": {
+    "de": "Graurücken-Musendrossel",
+    "zh": "灰背夜鸫",
+    "ebird": "https://ebird.org/species/sbnthr1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/catharus-fuscater.webp",
+      "autor": "Newt Wheeler",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/589762774",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250598.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250598",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/609940",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Catharus ustulatus": {
+    "de": "Zwergmusendrossel",
+    "zh": "斯氏夜鸫",
+    "ebird": "https://ebird.org/species/swathr?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/catharus-ustulatus.webp",
+      "autor": "no rights reserved",
+      "licencia": "CC0 1.0",
+      "fuente": "https://www.inaturalist.org/photos/137845507",
+      "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250602.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250602",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/771318",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Cercomacroides nigrescens": {
+    "de": "Schwarzgrau-Ameisenfänger",
+    "zh": "淡黑蚁鸟",
+    "ebird": "https://ebird.org/species/blaant4?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/cercomacroides-nigrescens.webp",
+      "autor": "Renato Moraes",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/321901680",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC147758.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 3.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "fuente": "https://xeno-canto.org/147758",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/8420",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Chamaepetes goudotii": {
+    "de": "Sichelguan",
+    "zh": "褐镰翅冠雉",
+    "ebird": "https://ebird.org/species/siwgua1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/chamaepetes-goudotii.webp",
+      "autor": "Christoph Moning",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/238606922",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/10683",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Chionomesa lactea": {
+    "de": "Saphiramazilie",
+    "zh": "蓝喉蜂鸟",
+    "ebird": "https://ebird.org/species/saseme1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/chionomesa-lactea.webp",
+      "autor": "Christoph Moning",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/330283348",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/493466",
+    "rasgos": {
+      "dieta": "nectarivore",
+      "habitat": "forest"
+    }
+  },
+  "Chlorophonia cyanea": {
+    "de": "Grünorganist",
+    "zh": "蓝枕绿雀",
+    "ebird": "https://ebird.org/species/blnchl1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/chlorophonia-cyanea.webp",
+      "autor": "Enéas V. Gouvêa Junior",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/488531997",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250630.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250630",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/763201",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Chlorophonia cyanocephala": {
+    "de": "Goldbürzelorganist",
+    "zh": "金腰歌雀",
+    "ebird": "https://ebird.org/species/goreup1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/chlorophonia-cyanocephala.webp",
+      "autor": "Lindolfo Souto",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/607270551",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC242599.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/242599",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/764389",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Chloropipo unicolor": {
+    "de": "Einfarbpipra",
+    "zh": "辉绿娇鹟",
+    "ebird": "https://ebird.org/species/jetman2?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/chloropipo-unicolor.webp",
+      "autor": "Thibaud Aronson",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/583312262",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC249846.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/249846",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/815631",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Chlorospingus flavigularis": {
+    "de": "Gelbkehl-Grünammer",
+    "zh": "黄喉丛唐纳雀",
+    "ebird": "https://ebird.org/species/ytbtan1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/chlorospingus-flavigularis.webp",
+      "autor": "Esteban Poveda",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/111061110",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250640.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250640",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/8364",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Chlorospingus flavopectus": {
+    "de": "Finkengrünammer",
+    "zh": "丛唐纳雀",
+    "ebird": "https://ebird.org/species/cobtan1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/chlorospingus-flavopectus.webp",
+      "autor": "Kevin Brix",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/478683155",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250643.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250643",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/97796",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Chlorospingus parvirostris": {
+    "de": "Kurzschnabel-Grünammer",
+    "zh": "短嘴丛唐纳雀",
+    "ebird": "https://ebird.org/species/shbbut1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/chlorospingus-parvirostris.webp",
+      "autor": "Esteban Poveda",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/109671205",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250645.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250645",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/183319",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Chondrohierax uncinatus": {
+    "de": "Langschnabelweih",
+    "zh": "钩嘴鸢",
+    "ebird": "https://ebird.org/species/hobkit?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/chondrohierax-uncinatus.webp",
+      "autor": "John G. Phillips",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/251002318",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/922813",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Chroicocephalus serranus": {
+    "de": "Andenmöwe",
+    "zh": "安第斯鸥",
+    "ebird": "https://ebird.org/species/andgul1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/chroicocephalus-serranus.webp",
+      "autor": "Esteban Poveda",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/173548320",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251039.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251039",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/47245",
+    "rasgos": {
+      "dieta": "aquatic predator",
+      "habitat": "wetland"
+    }
+  },
+  "Cissopis leverianus": {
+    "de": "Elstertangare",
+    "zh": "鹊色唐纳雀",
+    "ebird": "https://ebird.org/species/magtan2?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/cissopis-leverianus.webp",
+      "autor": "Esteban Poveda",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/111057418",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC242423.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/242423",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/221115",
+    "rasgos": {
+      "dieta": "omnivore",
+      "habitat": "woodland"
+    }
+  },
+  "Coeligena coeligena": {
+    "de": "Bronzekolibri",
+    "zh": "铜色星额蜂鸟",
+    "ebird": "https://ebird.org/species/broinc1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/coeligena-coeligena.webp",
+      "autor": "Dan Vickers",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/477441522",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/47863",
+    "rasgos": {
+      "dieta": "nectarivore",
+      "habitat": "forest"
+    }
+  },
+  "Coereba flaveola": {
+    "de": "Zuckervogel",
+    "zh": "曲嘴森莺",
+    "ebird": "https://ebird.org/species/banana?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/coereba-flaveola.webp",
+      "autor": "Leon-bojarczuk - Flickr page",
+      "licencia": "CC BY-SA 2.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Bananaquits.jpg",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "audio": {
+      "archivo": "audio/XC250687.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250687",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/91673",
+    "rasgos": {
+      "dieta": "nectarivore",
+      "habitat": "shrubland"
+    }
+  },
+  "Colaptes rivolii": {
+    "de": "Rotmantelspecht",
+    "zh": "红背啄木鸟",
+    "ebird": "https://ebird.org/species/crmwoo2?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/colaptes-rivolii.webp",
+      "autor": "Frank Dietze",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/461931949",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250690.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250690",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/609963",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Colaptes rubiginosus": {
+    "de": "Olivmantelspecht",
+    "zh": "高原啄木鸟",
+    "ebird": "https://ebird.org/species/goowoo1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/colaptes-rubiginosus.webp",
+      "autor": "Derek Spencer",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/468477646",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250692.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250692",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/5244",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Colibri coruscans": {
+    "de": "Glanz-Veilchenohrkolibri",
+    "zh": "辉紫耳蜂鸟",
+    "ebird": "https://ebird.org/species/spvear1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/colibri-coruscans.webp",
+      "autor": "Esteban Poveda",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/172797541",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC666151.mp3",
+      "autor": "aves_SDA_Bogota",
+      "licencia": "CC BY 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+      "fuente": "https://xeno-canto.org/666151",
+      "origen": "Colombia"
+    },
+    "xc": "https://xeno-canto.org/90677",
+    "rasgos": {
+      "dieta": "nectarivore",
+      "habitat": "human modified"
+    }
+  },
+  "Colibri cyanotus": {
+    "de": "Berg-Veilchenohrkolibri",
+    "zh": "小紫耳蜂鸟",
+    "ebird": "https://ebird.org/species/lesvio1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/colibri-cyanotus.webp",
+      "autor": "Annika Lindqvist",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/2383409",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250701.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250701",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/922963",
+    "rasgos": {
+      "dieta": "nectarivore",
+      "habitat": "forest"
+    }
+  },
+  "Colibri delphinae": {
+    "de": "Braun-Veilchenohrkolibri",
+    "zh": "褐紫耳蜂鸟",
+    "ebird": "https://ebird.org/species/brvear1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/colibri-delphinae.webp",
+      "autor": "Jay Pruett",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/271461415",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250698.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250698",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/97094",
+    "rasgos": {
+      "dieta": "nectarivore",
+      "habitat": "forest"
+    }
+  },
+  "Contopus fumigatus": {
+    "de": "Schieferschnäppertyrann",
+    "zh": "烟色绿霸鹟",
+    "ebird": "https://ebird.org/species/smcpew1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/contopus-fumigatus.webp",
+      "autor": "Attila Oláh",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/294005007",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250718.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250718",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/62203",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Contopus sordidulus": {
+    "de": "Blasskehl-Schnäppertyrann",
+    "zh": "西绿霸鹟",
+    "ebird": "https://ebird.org/species/wewpew?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/contopus-sordidulus.webp",
+      "autor": "Jason Alexander",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/454113844",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250722.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250722",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/764483",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Contopus virens": {
+    "de": "Hellbauch-Schnäppertyrann",
+    "zh": "东绿霸鹟",
+    "ebird": "https://ebird.org/species/eawpew?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/contopus-virens.webp",
+      "autor": "Whitney Mattila",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/21177779",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC86752.mp3",
+      "autor": "Jonathon Jongsma",
+      "licencia": "CC BY-SA 3.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "fuente": "https://xeno-canto.org/86752",
+      "origen": "United States"
+    },
+    "xc": "https://xeno-canto.org/91443",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Cranioleuca curtata": {
+    "de": "Graubrauen-Baumschlüpfer",
+    "zh": "灰眉针尾雀",
+    "ebird": "https://ebird.org/species/asbspi1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/cranioleuca-curtata.webp",
+      "autor": "GERMAN LEONEL SARMIENTO CRUZ",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/26714244",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250725.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250725",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/97785",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Crypturellus cinereus": {
+    "de": "Grautinamu",
+    "zh": "灰穴䳍",
+    "ebird": "https://ebird.org/species/cintin1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/crypturellus-cinereus.webp",
+      "autor": "no rights reserved",
+      "licencia": "CC0 1.0",
+      "fuente": "https://www.inaturalist.org/photos/591902695",
+      "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250734.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250734",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/97090",
+    "rasgos": {
+      "dieta": "omnivore",
+      "habitat": "forest"
+    }
+  },
+  "Crypturellus obsoletus": {
+    "de": "Kastanientinamu",
+    "zh": "褐穴䳍",
+    "ebird": "https://ebird.org/species/brotin1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/crypturellus-obsoletus.webp",
+      "autor": "Miguel",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/716834014",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC249898.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/249898",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/93395",
+    "rasgos": {
+      "dieta": "omnivore",
+      "habitat": "forest"
+    }
+  },
+  "Cyanocorax violaceus": {
+    "de": "Hyazinthblaurabe",
+    "zh": "紫蓝鸦",
+    "ebird": "https://ebird.org/species/viojay1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/cyanocorax-violaceus.webp",
+      "autor": "Esteban Poveda",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/100546451",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250742.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250742",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/99607",
+    "rasgos": {
+      "dieta": "omnivore",
+      "habitat": "forest"
+    }
+  },
+  "Cyanocorax yncas": {
+    "de": "Inkablaurabe",
+    "zh": "绿蓝鸦",
+    "ebird": "https://ebird.org/species/grnjay?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/cyanocorax-yncas.webp",
+      "autor": "Esteban Poveda",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/111061806",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250745.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250745",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/90483",
+    "rasgos": {
+      "dieta": "omnivore",
+      "habitat": "forest"
+    }
+  },
+  "Cyclarhis gujanensis": {
+    "de": "Rostbrauenvireo",
+    "zh": "棕眉鵙雀",
+    "ebird": "https://ebird.org/species/rubpep1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/cyclarhis-gujanensis.webp",
+      "autor": "Lucila Trussi",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/726374615",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250751.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250751",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/76349",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Cyphorhinus thoracicus": {
+    "de": "Kastanienbrust-Zaunkönig",
+    "zh": "南栗胸歌鹪鹩",
+    "ebird": "https://ebird.org/species/chbwre3?siteLanguage=es",
+    "foto": {
+      "tipo": "ilustracion",
+      "archivo": "fotos/cyphorhinus-thoracicus.webp",
+      "autor": "J. Werner",
+      "licencia": "Public Domain",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Cyphorhinus_thoracicus_Tschudi_1846.png",
+      "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250761.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250761",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/97043",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Diglossa caerulescens": {
+    "de": "Silberhakenschnabel",
+    "zh": "浅蓝刺花鸟",
+    "ebird": "https://ebird.org/species/bluflo1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/diglossa-caerulescens.webp",
+      "autor": "no rights reserved",
+      "licencia": "CC0 1.0",
+      "fuente": "https://www.inaturalist.org/photos/655542806",
+      "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC242544.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/242544",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/75255",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Diglossa cyanea": {
+    "de": "Maskenhakenschnabel",
+    "zh": "花脸刺花鸟",
+    "ebird": "https://ebird.org/species/masflo7?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/diglossa-cyanea.webp",
+      "autor": "Esteban Poveda",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/167815151",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250774.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250774",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/63398",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Diglossa glauca": {
+    "de": "Ultramarin-Hakenschnabel",
+    "zh": "蓝刺花鸟",
+    "ebird": "https://ebird.org/species/debflo1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/diglossa-glauca.webp",
+      "autor": "John G. Phillips",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/60694504",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250781.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250781",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/270258",
+    "rasgos": {
+      "dieta": "omnivore",
+      "habitat": "forest"
+    }
+  },
+  "Diglossa mystacalis": {
+    "de": "Barthakenschnabel",
+    "zh": "须刺花鸟",
+    "ebird": "https://ebird.org/species/mouflo1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/diglossa-mystacalis.webp",
+      "autor": "Tim",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/340286363",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/672317",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Diglossa sittoides": {
+    "de": "Rostbauch-Hakenschnabel",
+    "zh": "锈色刺花鸟",
+    "ebird": "https://ebird.org/species/rusflo1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/diglossa-sittoides.webp",
+      "autor": "no rights reserved",
+      "licencia": "CC0 1.0",
+      "fuente": "https://www.inaturalist.org/photos/59784857",
+      "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC242569.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/242569",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/5602",
+    "rasgos": {
+      "dieta": "omnivore",
+      "habitat": "forest"
+    }
+  },
+  "Dryocopus lineatus": {
+    "de": "Linienspecht",
+    "zh": "细纹黑啄木鸟",
+    "ebird": "https://ebird.org/species/linwoo1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/dryocopus-lineatus.webp",
+      "autor": "Juan Rey",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/62703204",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/764",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Dysithamnus mentalis": {
+    "de": "Olivgrau-Ameisenvogel",
+    "zh": "淡色蚁鵙",
+    "ebird": "https://ebird.org/species/plaant1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/dysithamnus-mentalis.webp",
+      "autor": "tomas_kay",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/413289213",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250807.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250807",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/62145",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Elaenia albiceps": {
+    "de": "Weißkronen-Olivtyrann",
+    "zh": "白冠拟霸鹟",
+    "ebird": "https://ebird.org/species/whcela1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/elaenia-albiceps.webp",
+      "autor": "Tomás Román de la Fuente",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/180484620",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250320.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250320",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/657778",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Elaenia chiriquensis": {
+    "de": "Grauwangen-Olivtyrann",
+    "zh": "小拟霸鹟",
+    "ebird": "https://ebird.org/species/lesela1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/elaenia-chiriquensis.webp",
+      "autor": "no rights reserved",
+      "licencia": "CC0 1.0",
+      "fuente": "https://www.inaturalist.org/photos/30057530",
+      "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC246362.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/246362",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/41704",
+    "rasgos": {
+      "dieta": "omnivore",
+      "habitat": "shrubland"
+    }
+  },
+  "Elaenia pallatangae": {
+    "de": "Sierraolivtyrann",
+    "zh": "岭拟霸鹟",
+    "ebird": "https://ebird.org/species/sieela3?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/elaenia-pallatangae.webp",
+      "autor": "Esteban Poveda",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/172795532",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250813.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250813",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/97755",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Elliotomyia chionogaster": {
+    "de": "Weißbauchamazilie",
+    "zh": "白腹蜂鸟",
+    "ebird": "https://ebird.org/species/whbhum1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/elliotomyia-chionogaster.webp",
+      "autor": "Dan MacNeal",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/26824008",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/93301",
+    "rasgos": {
+      "dieta": "nectarivore",
+      "habitat": "shrubland"
+    }
+  },
+  "Empidonax alnorum": {
+    "de": "Erlenschnäppertyrann",
+    "zh": "桤木纹霸鹟",
+    "ebird": "https://ebird.org/species/aldfly?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/empidonax-alnorum.webp",
+      "autor": "GERMAN LEONEL SARMIENTO CRUZ",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/16158047",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC78890.mp3",
+      "autor": "Jonathon Jongsma",
+      "licencia": "CC BY-SA 3.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "fuente": "https://xeno-canto.org/78890",
+      "origen": "United States"
+    },
+    "xc": "https://xeno-canto.org/313135",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "shrubland"
+    }
+  },
+  "Entomodestes leucotis": {
+    "de": "Weißohrklarino",
+    "zh": "白耳孤鸫",
+    "ebird": "https://ebird.org/species/whesol1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/entomodestes-leucotis.webp",
+      "autor": "David F. Belmonte",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/429732382",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/97757",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Eubucco versicolor": {
+    "de": "Buntbartvogel",
+    "zh": "彩拟啄木鸟",
+    "ebird": "https://ebird.org/species/verbar1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/eubucco-versicolor.webp",
+      "autor": "capacoscar",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/547807389",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/763161",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Euphonia chlorotica": {
+    "de": "Purpurkehlorganist",
+    "zh": "紫喉歌雀",
+    "ebird": "https://ebird.org/species/puteup1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/euphonia-chlorotica.webp",
+      "autor": "Thibaud Aronson",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/114805174",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "xc": "https://xeno-canto.org/47391",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Euphonia laniirostris": {
+    "de": "Dickschnabelorganist",
+    "zh": "厚嘴歌雀",
+    "ebird": "https://ebird.org/species/thbeup1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/euphonia-laniirostris.webp",
+      "autor": "Aitor",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/25305352",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC242617.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/242617",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/764494",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Grallaria capitalis": {
+    "de": "Rostameisenpitta",
+    "zh": "枣红蚁鸫",
+    "ebird": "https://ebird.org/species/bayant1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/grallaria-capitalis.webp",
+      "autor": "Thibaud Aronson",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/107076641",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "xc": "https://xeno-canto.org/922951",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Heliodoxa rubinoides": {
+    "de": "Braunbauch-Brillantkolibri",
+    "zh": "棕胸辉蜂鸟",
+    "ebird": "https://ebird.org/species/fabbri1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/heliodoxa-rubinoides.webp",
+      "autor": "Bill Levine",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/358695749",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250932.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250932",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/27781",
+    "rasgos": {
+      "dieta": "nectarivore",
+      "habitat": "forest"
+    }
+  },
+  "Henicorhina leucophrys": {
+    "de": "Einsiedlerzaunkönig",
+    "zh": "灰胸林鹩",
+    "ebird": "https://ebird.org/species/gbwwre1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/henicorhina-leucophrys.webp",
+      "autor": "Miguel",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/460024586",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250964.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250964",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/91065",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Herpsilochmus motacilloides": {
+    "de": "Fahlbauch-Ameisenfänger",
+    "zh": "白腹蚁鹩",
+    "ebird": "https://ebird.org/species/crbant1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/herpsilochmus-motacilloides.webp",
+      "autor": "Thibaud Aronson",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/670441317",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "xc": "https://xeno-canto.org/450255",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Hylophilus olivaceus": {
+    "de": "Olivvireo",
+    "zh": "橄榄绿莺雀",
+    "ebird": "https://ebird.org/species/oligre1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/hylophilus-olivaceus.webp",
+      "autor": "Thibaud Aronson",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/73655445",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC242796.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/242796",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/815624",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Ibycter americanus": {
+    "de": "Rotkehlkarakara",
+    "zh": "红喉巨隼",
+    "ebird": "https://ebird.org/species/retcar2?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/ibycter-americanus.webp",
+      "autor": "Jo Roberts",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/578031642",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC513592.mp3",
+      "autor": "Oliver Komar",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/513592",
+      "origen": "Panama"
+    },
+    "xc": "https://xeno-canto.org/962443",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Iridophanes pulcherrimus": {
+    "de": "Halsband-Naschvogel",
+    "zh": "金领旋蜜雀",
+    "ebird": "https://ebird.org/species/gochon2?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/iridophanes-pulcherrimus.webp",
+      "autor": "Norma Malinowski",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/27502386",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/763205",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Iridosornis analis": {
+    "de": "Gelbkehl-Bergtangare",
+    "zh": "黄喉彩裸鼻雀",
+    "ebird": "https://ebird.org/species/yettan1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/iridosornis-analis.webp",
+      "autor": "Thibaud Aronson",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/75659406",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251025.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251025",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/8740",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Lepidocolaptes lacrymiger": {
+    "de": "Bergwald-Baumsteiger",
+    "zh": "山䴕雀",
+    "ebird": "https://ebird.org/species/monwoo1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/lepidocolaptes-lacrymiger.webp",
+      "autor": "Esteban Poveda",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/416242628",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251047.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251047",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/97702",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Leptotila verreauxi": {
+    "de": "Blauringtaube",
+    "zh": "白额棕翅鸠",
+    "ebird": "https://ebird.org/species/whtdov?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/leptotila-verreauxi.webp",
+      "autor": "Francis Pérez",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/306009964",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC112747.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 3.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "fuente": "https://xeno-canto.org/112747",
+      "origen": "Argentina"
+    },
+    "xc": "https://xeno-canto.org/657780",
+    "rasgos": {
+      "dieta": "granivore",
+      "habitat": "shrubland"
+    }
+  },
+  "Lochmias nematura": {
+    "de": "Flussuferschlüpfer",
+    "zh": "尖尾溪雀",
+    "ebird": "https://ebird.org/species/shtstr1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/lochmias-nematura.webp",
+      "autor": "David F. Belmonte",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/446377319",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251069.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251069",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/813715",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "riverine"
+    }
+  },
+  "Lophotriccus pileatus": {
+    "de": "Rot-Schuppenkopftyrann",
+    "zh": "鳞冠侏霸鹟",
+    "ebird": "https://ebird.org/species/scptyr1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/lophotriccus-pileatus.webp",
+      "autor": "Roger A. Morales-Flores",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/186495179",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251070.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251070",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/97044",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Malacoptila fulvogularis": {
+    "de": "Ockerkehl-Faulvogel",
+    "zh": "黑纹蓬头䴕",
+    "ebird": "https://ebird.org/species/blspuf1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/malacoptila-fulvogularis.webp",
+      "autor": "Thibaud Aronson",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/71083526",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251073.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251073",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/677097",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Megascops ingens": {
+    "de": "Rostkreischeule",
+    "zh": "萨氏角鸮",
+    "ebird": "https://ebird.org/species/rufsco1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/megascops-ingens.webp",
+      "autor": "David F. Belmonte",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/474212246",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251093.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251093",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/97045",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Mionectes striaticollis": {
+    "de": "Graukappen-Pipratyrann",
+    "zh": "纹颈霸鹟",
+    "ebird": "https://ebird.org/species/stnfly1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/mionectes-striaticollis.webp",
+      "autor": "Luis G Restrepo",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/475038537",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251135.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251135",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/771534",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Momotus aequatorialis": {
+    "de": "Hochlandmotmot",
+    "zh": "高原翠鴗",
+    "ebird": "https://ebird.org/species/higmot1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/momotus-aequatorialis.webp",
+      "autor": "Daniel Hincapie",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/138247480",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/75227",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Myiarchus tuberculifer": {
+    "de": "Schwarzkappen-Schopftyrann",
+    "zh": "暗顶蝇霸鹟",
+    "ebird": "https://ebird.org/species/ducfly?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/myiarchus-tuberculifer.webp",
+      "autor": "avocat",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/479355727",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251156.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251156",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/8392",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Myioborus melanocephalus": {
+    "de": "Brillenwaldsänger",
+    "zh": "黑头鸲莺",
+    "ebird": "https://ebird.org/species/spered1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/myioborus-melanocephalus.webp",
+      "autor": "Claude Kolwelter",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/341915971",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251158.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251158",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/91948",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Myioborus miniatus": {
+    "de": "Larvenwaldsänger",
+    "zh": "暗喉鸲莺",
+    "ebird": "https://ebird.org/species/sltred?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/myioborus-miniatus.webp",
+      "autor": "no rights reserved",
+      "licencia": "CC0 1.0",
+      "fuente": "https://www.inaturalist.org/photos/418319494",
+      "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251164.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251164",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/90494",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Myiodynastes chrysocephalus": {
+    "de": "Andenmaskentyrann",
+    "zh": "金顶大嘴霸鹟",
+    "ebird": "https://ebird.org/species/gocfly1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/myiodynastes-chrysocephalus.webp",
+      "autor": "Pirataber",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/59898705",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250193.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250193",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/82898",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Myiodynastes maculatus": {
+    "de": "Süd-Fleckenmaskentyrann",
+    "zh": "纹大嘴霸鹟",
+    "ebird": "https://ebird.org/species/strfly1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/myiodynastes-maculatus.webp",
+      "autor": "Wallace Carneiro Almeida",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/744810892",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250355.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250355",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/962959",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Myiothlypis coronata": {
+    "de": "Goldscheitel-Waldsänger",
+    "zh": "褐冠王森莺",
+    "ebird": "https://ebird.org/species/rucwar1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/myiothlypis-coronata.webp",
+      "autor": "Rob Foster",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/351823544",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251196.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251196",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/8344",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Myiothlypis luteoviridis": {
+    "de": "Bonapartewaldsänger",
+    "zh": "柠黄王森莺",
+    "ebird": "https://ebird.org/species/citwar1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/myiothlypis-luteoviridis.webp",
+      "autor": "Cullen Hanks",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/108445363",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251199.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251199",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/97826",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Myiothlypis signata": {
+    "de": "Bergbach-Waldsänger",
+    "zh": "淡脚王森莺",
+    "ebird": "https://ebird.org/species/palwar1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/myiothlypis-signata.webp",
+      "autor": "David F. Belmonte",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/583996389",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/92329",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Myiozetetes similis": {
+    "de": "Rotscheitel-Maskentyrann",
+    "zh": "群栖短嘴霸鹟",
+    "ebird": "https://ebird.org/species/socfly1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/myiozetetes-similis.webp",
+      "autor": "Ricard Busquets Reverte",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/211126293",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250166.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250166",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/764419",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "shrubland"
+    }
+  },
+  "Nesotriccus murinus": {
+    "de": "Graubraun-Kleintyrann",
+    "zh": "灰色小霸鹟",
+    "ebird": "https://ebird.org/species/y01204?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/nesotriccus-murinus.webp",
+      "autor": "no rights reserved",
+      "licencia": "CC0 1.0",
+      "fuente": "https://www.inaturalist.org/photos/436555399",
+      "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "xc": "https://xeno-canto.org/1185518"
+  },
+  "Nyctibius griseus": {
+    "de": "Klagetagschläfer",
+    "zh": "钩嘴夜鹰",
+    "ebird": "https://ebird.org/species/compot1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/nyctibius-griseus.webp",
+      "autor": "Bill Levine",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/358230377",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251264.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251264",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/964913",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Nyctidromus albicollis": {
+    "de": "Pauraquenachtschwalbe",
+    "zh": "帕拉夜鹰",
+    "ebird": "https://ebird.org/species/compau?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/nyctidromus-albicollis.webp",
+      "autor": "Helio Lourencini",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/93030297",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251270.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251270",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/957234",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "woodland"
+    }
+  },
+  "Ocreatus underwoodii": {
+    "de": "Flaggensylphe (Artenkomplex)",
+    "zh": "盘尾蜂鸟（复合种）",
+    "ebird": "https://ebird.org/species/boorat1?siteLanguage=es",
+    "alias_es": "Colibrí Cola de Raqueta",
+    "nota": "El CSV conserva el nombre Ocreatus underwoodii. Algunas listas peruanas lo usan en sentido amplio para el colibrí cola de raqueta. La ficha de eBird aplica una clasificación que divide ese grupo en tres especies. La asignación del registro local a esa clasificación requiere revisión."
+  },
+  "Ortalis guttata": {
+    "de": "Tüpfelguan",
+    "zh": "鳞斑小冠雉",
+    "ebird": "https://ebird.org/species/specha3?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/ortalis-guttata.webp",
+      "autor": "Vincent A. Vos",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/220537501",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251286.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251286",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/962446",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "shrubland"
+    }
+  },
+  "Pachyramphus versicolor": {
+    "de": "Wellenbekarde",
+    "zh": "斑纹厚嘴霸鹟",
+    "ebird": "https://ebird.org/species/barbec1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/pachyramphus-versicolor.webp",
+      "autor": "no rights reserved",
+      "licencia": "CC0 1.0",
+      "fuente": "https://www.inaturalist.org/photos/460043578",
+      "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251301.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251301",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/707837",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Pardirallus nigricans": {
+    "de": "Dunkelralle",
+    "zh": "暗色秧鸡",
+    "ebird": "https://ebird.org/species/blarai1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/pardirallus-nigricans.webp",
+      "autor": "Gustavo Cattivelli Caruso",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/504920502",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/227207",
+    "rasgos": {
+      "dieta": "aquatic predator",
+      "habitat": "wetland"
+    }
+  },
+  "Patagioenas fasciata": {
+    "de": "Bandtaube",
+    "zh": "北斑尾鸽",
+    "ebird": "https://ebird.org/species/batpig1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/patagioenas-fasciata.webp",
+      "autor": "Kristiina Hurme",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/7029758",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/82921",
+    "rasgos": {
+      "dieta": "granivore",
+      "habitat": "forest"
+    }
+  },
+  "Patagioenas plumbea": {
+    "de": "Weintaube",
+    "zh": "铅灰鸽",
+    "ebird": "https://ebird.org/species/plupig2?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/patagioenas-plumbea.webp",
+      "autor": "David Rankin",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/149995970",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251309.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251309",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/964873",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Patagioenas subvinacea": {
+    "de": "Purpurtaube",
+    "zh": "赤鸽",
+    "ebird": "https://ebird.org/species/rudpig?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/patagioenas-subvinacea.webp",
+      "autor": "Esteban Poveda",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/114354642",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251311.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251311",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/964877",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Phaethornis guy": {
+    "de": "Grünschattenkolibri",
+    "zh": "绿隐蜂鸟",
+    "ebird": "https://ebird.org/species/greher1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/phaethornis-guy.webp",
+      "autor": "Guy Babineau",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/255718483",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251326.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251326",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/227576",
+    "rasgos": {
+      "dieta": "nectarivore",
+      "habitat": "forest"
+    }
+  },
+  "Pharomachrus auriceps": {
+    "de": "Goldkopftrogon",
+    "zh": "金头绿咬鹃",
+    "ebird": "https://ebird.org/species/gohque1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/pharomachrus-auriceps.webp",
+      "autor": "Manuel Vicente Miranda del Solar",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/334465291",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/707839",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Pheucticus chrysogaster": {
+    "de": "Gelbbauch-Kernknacker",
+    "zh": "黄腹斑翅雀",
+    "ebird": "https://ebird.org/species/gobgro1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/pheucticus-chrysogaster.webp",
+      "autor": "Esteban Poveda",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/169932052",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC242928.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/242928",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/5239",
+    "rasgos": {
+      "dieta": "omnivore",
+      "habitat": "forest"
+    }
+  },
+  "Pheugopedius coraya": {
+    "de": "Corayazaunkönig",
+    "zh": "科拉苇鹪鹩",
+    "ebird": "https://ebird.org/species/corwre1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/pheugopedius-coraya.webp",
+      "autor": "no rights reserved",
+      "licencia": "CC0 1.0",
+      "fuente": "https://www.inaturalist.org/photos/402005004",
+      "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251338.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251338",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/97798",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Phylloscartes ventralis": {
+    "de": "Olivgelb-Laubtyrann",
+    "zh": "点颊姬霸鹟",
+    "ebird": "https://ebird.org/species/moctyr2?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/phylloscartes-ventralis.webp",
+      "autor": "Mariano Cosentino",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/548396035",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/91945",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Piaya cayana": {
+    "de": "Eichhornkuckuck",
+    "zh": "灰腹棕鹃",
+    "ebird": "https://ebird.org/species/squcuc1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/piaya-cayana.webp",
+      "autor": "no rights reserved",
+      "licencia": "CC0 1.0",
+      "fuente": "https://www.inaturalist.org/photos/405214478",
+      "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "xc": "https://xeno-canto.org/962453",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Pionus tumultuosus": {
+    "de": "Purpurstirnpapagei",
+    "zh": "紫冠鹦哥",
+    "ebird": "https://ebird.org/species/spfpar1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/pionus-tumultuosus.webp",
+      "autor": "Dan Riley",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/107118895",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/448335",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Piranga flava": {
+    "de": "Zinnoberkardinal",
+    "zh": "暗红丽唐纳雀",
+    "ebird": "https://ebird.org/species/heptan?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/piranga-flava.webp",
+      "autor": "danygl",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/58727053",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/88210",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Piranga leucoptera": {
+    "de": "Weißbindenkardinal",
+    "zh": "白翅丽唐纳雀",
+    "ebird": "https://ebird.org/species/whwtan1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/piranga-leucoptera.webp",
+      "autor": "avocat",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/479330280",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC242979.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/242979",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/150853",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Piranga rubra": {
+    "de": "Sommerkardinal",
+    "zh": "玫红丽唐纳雀",
+    "ebird": "https://ebird.org/species/sumtan?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/piranga-rubra.webp",
+      "autor": "no rights reserved",
+      "licencia": "CC0 1.0",
+      "fuente": "https://www.inaturalist.org/photos/653294587",
+      "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC242982.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/242982",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/771332",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Premnoplex brunnescens": {
+    "de": "Hellkehl-Stachelschwanz",
+    "zh": "点斑尾雀",
+    "ebird": "https://ebird.org/species/spobar1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/premnoplex-brunnescens.webp",
+      "autor": "no rights reserved",
+      "licencia": "CC0 1.0",
+      "fuente": "https://www.inaturalist.org/photos/561144161",
+      "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251412.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251412",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/45838",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Psarocolius angustifrons": {
+    "de": "Breithauben-Stirnvogel",
+    "zh": "褐背拟椋鸟",
+    "ebird": "https://ebird.org/species/ruboro1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/psarocolius-angustifrons.webp",
+      "autor": "Esteban Poveda",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/114352478",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC857009.mp3",
+      "autor": "Gonzalo Nazati",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/857009",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/98371",
+    "rasgos": {
+      "dieta": "omnivore",
+      "habitat": "forest"
+    }
+  },
+  "Psarocolius atrovirens": {
+    "de": "Grünschnabel-Stirnvogel",
+    "zh": "暗绿拟椋鸟",
+    "ebird": "https://ebird.org/species/dugoro1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/psarocolius-atrovirens.webp",
+      "autor": "Claude Kolwelter",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/342414474",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/97800",
+    "rasgos": {
+      "dieta": "omnivore",
+      "habitat": "forest"
+    }
+  },
+  "Pseudocolaptes boissonneautii": {
+    "de": "Weißwangen-Astspäher",
+    "zh": "条纹簇颊灶鸫",
+    "ebird": "https://ebird.org/species/strtuf1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/pseudocolaptes-boissonneautii.webp",
+      "autor": "Thibaud Aronson",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/68808554",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251425.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251425",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/97811",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Pseudotriccus ruficeps": {
+    "de": "Rotkopftyrann",
+    "zh": "棕头侏霸鹟",
+    "ebird": "https://ebird.org/species/rhptyr1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/pseudotriccus-ruficeps.webp",
+      "autor": "Christoph Moning",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/104811521",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251427.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251427",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/8568",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Psittacara leucophthalmus": {
+    "de": "Pavuasittich",
+    "zh": "白眼鹦哥",
+    "ebird": "https://ebird.org/species/whepar2?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/psittacara-leucophthalmus.webp",
+      "autor": "Gonzalo Romero",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/607795751",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251438.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251438",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/964635",
+    "rasgos": {
+      "dieta": "omnivore",
+      "habitat": "forest"
+    }
+  },
+  "Psittacara mitratus": {
+    "de": "Rotmaskensittich",
+    "zh": "红耳绿鹦哥",
+    "ebird": "https://ebird.org/species/mitpar?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/psittacara-mitratus.webp",
+      "autor": "James M. Maley",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/63107606",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/47204",
+    "rasgos": {
+      "dieta": "granivore",
+      "habitat": "forest"
+    }
+  },
+  "Pulsatrix melanota": {
+    "de": "Bindenkauz",
+    "zh": "斑腹眼镜鸮",
+    "ebird": "https://ebird.org/species/babowl1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/pulsatrix-melanota.webp",
+      "autor": "Sebastian Doak",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/589667216",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251444.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251444",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/86568",
+    "rasgos": {
+      "dieta": "vertivore",
+      "habitat": "forest"
+    }
+  },
+  "Pygochelidon cyanoleuca": {
+    "de": "Schwarzsteißschwalbe",
+    "zh": "蓝白南美燕",
+    "ebird": "https://ebird.org/species/bawswa1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/pygochelidon-cyanoleuca.webp",
+      "autor": "Ryan F. Mandelbaum",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/549070609",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC242902.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/242902",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/97791",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "human modified"
+    }
+  },
+  "Pyrrhomyias cinnamomeus": {
+    "de": "Zimttyrann",
+    "zh": "桂红霸鹟",
+    "ebird": "https://ebird.org/species/cinfly2?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/pyrrhomyias-cinnamomeus.webp",
+      "autor": "Zac Peterson",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/228115271",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251451.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251451",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/97825",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Ramphocelus carbo": {
+    "de": "Purpurtangare",
+    "zh": "银嘴唐纳雀",
+    "ebird": "https://ebird.org/species/sibtan2?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/ramphocelus-carbo.webp",
+      "autor": "Esteban Poveda",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/114358486",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC243031.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/243031",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/965315",
+    "rasgos": {
+      "dieta": "omnivore",
+      "habitat": "human modified"
+    }
+  },
+  "Rupornis magnirostris": {
+    "de": "Wegebussard",
+    "zh": "阔嘴鵟",
+    "ebird": "https://ebird.org/species/roahaw?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/rupornis-magnirostris.webp",
+      "autor": "no rights reserved",
+      "licencia": "CC0 1.0",
+      "fuente": "https://www.inaturalist.org/photos/70091993",
+      "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC353868.mp3",
+      "autor": "Diego Cueva",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/353868",
+      "origen": "Colombia"
+    },
+    "xc": "https://xeno-canto.org/963015",
+    "rasgos": {
+      "dieta": "vertivore",
+      "habitat": "forest"
+    }
+  },
+  "Saltator coerulescens": {
+    "de": "Grausaltator",
+    "zh": "灰背舞雀",
+    "ebird": "https://ebird.org/species/grasal3?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/saltator-coerulescens.webp",
+      "autor": "Luciano Massa",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/59691986",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC243057.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/243057",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/91558",
+    "rasgos": {
+      "dieta": "omnivore",
+      "habitat": "human modified"
+    }
+  },
+  "Saltator maximus": {
+    "de": "Buntkehlsaltator",
+    "zh": "黄喉舞雀",
+    "ebird": "https://ebird.org/species/butsal1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/saltator-maximus.webp",
+      "autor": "Esteban Poveda",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/100827546",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC989975.mp3",
+      "autor": "Edoardo",
+      "licencia": "CC BY 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+      "fuente": "https://xeno-canto.org/989975",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/99603",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "shrubland"
+    }
+  },
+  "Scytalopus atratus": {
+    "de": "Weißscheiteltapaculo",
+    "zh": "白冠窜鸟",
+    "ebird": "https://ebird.org/species/whctap1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/scytalopus-atratus.webp",
+      "autor": "Christoph Moning",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/168095436",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251499.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251499",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/8423",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Scytalopus femoralis": {
+    "de": "Schieferrückentapaculo",
+    "zh": "棕肛窜鸟",
+    "ebird": "https://ebird.org/species/ruvtap1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/scytalopus-femoralis.webp",
+      "autor": "Zieger M",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Rufous-vented_Tapaculo_P1017865_DxO8.jpg",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "xc": "https://xeno-canto.org/814299",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Setophaga pitiayumi": {
+    "de": "Elfenwaldsänger",
+    "zh": "绿背森莺",
+    "ebird": "https://ebird.org/species/tropar?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/setophaga-pitiayumi.webp",
+      "autor": "MarvalPhotography19",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/465541370",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC243096.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/243096",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/8391",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Sittasomus griseicapillus": {
+    "de": "Dünnschnabel-Baumsteiger",
+    "zh": "绿䴕雀",
+    "ebird": "https://ebird.org/species/oliwoo1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/sittasomus-griseicapillus.webp",
+      "autor": "Gaspar",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/513753763",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250231.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250231",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/965938",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Sphenopsis frontalis": {
+    "de": "Olivrücken-Finkentangare",
+    "zh": "绿拟雀",
+    "ebird": "https://ebird.org/species/olehem1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/sphenopsis-frontalis.webp",
+      "autor": "Aitor",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/318343273",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/97810",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Spinus magellanicus": {
+    "de": "Magellanzeisig",
+    "zh": "冠金翅雀",
+    "ebird": "https://ebird.org/species/hoosis1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/spinus-magellanicus.webp",
+      "autor": "Esteban Poveda",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/177277424",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251554.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251554",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/672319",
+    "rasgos": {
+      "dieta": "granivore",
+      "habitat": "shrubland"
+    }
+  },
+  "Spizaetus tyrannus": {
+    "de": "Tyrannenadler",
+    "zh": "黑鹰雕",
+    "ebird": "https://ebird.org/species/blheag1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/spizaetus-tyrannus.webp",
+      "autor": "Leonardo Breder Passalacqua",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/540438349",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251555.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251555",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/97028",
+    "rasgos": {
+      "dieta": "vertivore",
+      "habitat": "forest"
+    }
+  },
+  "Sporathraupis cyanocephala": {
+    "de": "Blaukopftangare",
+    "zh": "蓝枕裸鼻雀",
+    "ebird": "https://ebird.org/species/blctan2?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/sporathraupis-cyanocephala.webp",
+      "autor": "Sean Vanderluit",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/243592549",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251622.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251622",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/91954",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Stelgidopteryx ruficollis": {
+    "de": "Zimtkehlschwalbe",
+    "zh": "红翎毛翅燕",
+    "ebird": "https://ebird.org/species/srwswa1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/stelgidopteryx-ruficollis.webp",
+      "autor": "Donald Davesne",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/663372193",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/270955",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "shrubland"
+    }
+  },
+  "Stilpnia cyanicollis": {
+    "de": "Azurkopftangare",
+    "zh": "蓝颈靓唐纳雀",
+    "ebird": "https://ebird.org/species/blntan1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/stilpnia-cyanicollis.webp",
+      "autor": "Esteban Poveda",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/416267955",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC243145.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/243145",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/230490",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Synallaxis azarae": {
+    "de": "Azaradickichtschlüpfer",
+    "zh": "阿氏针尾雀",
+    "ebird": "https://ebird.org/species/azaspi1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/synallaxis-azarae.webp",
+      "autor": "Thibaud Aronson",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/76608368",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250294.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250294",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/97787",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Synallaxis gujanensis": {
+    "de": "Braunkappen-Dickichtschlüpfer",
+    "zh": "纯顶针尾雀",
+    "ebird": "https://ebird.org/species/plcspi1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/synallaxis-gujanensis.webp",
+      "autor": "no rights reserved",
+      "licencia": "CC0 1.0",
+      "fuente": "https://www.inaturalist.org/photos/210236150",
+      "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC248762.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/248762",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/922958",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Syndactyla rufosuperciliata": {
+    "de": "Ockerbrauen-Blattspäher",
+    "zh": "黄眉拾叶雀",
+    "ebird": "https://ebird.org/species/bbfgle1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/syndactyla-rufosuperciliata.webp",
+      "autor": "Gonzalo Romero",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/475078659",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250241.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250241",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/97795",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Tachycineta albiventer": {
+    "de": "Cayenneschwalbe",
+    "zh": "白翅树燕",
+    "ebird": "https://ebird.org/species/whwswa1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/tachycineta-albiventer.webp",
+      "autor": "Christoph Moning",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/160619092",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC243135.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/243135",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/965170",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "riverine"
+    }
+  },
+  "Tangara nigroviridis": {
+    "de": "Silberfleckentangare",
+    "zh": "辉斑靓唐纳雀",
+    "ebird": "https://ebird.org/species/bestan1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/tangara-nigroviridis.webp",
+      "autor": "Paul Hoekman",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/595739188",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251593.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251593",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/8396",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Tangara parzudakii": {
+    "de": "Rotstirntangare",
+    "zh": "火脸靓唐纳雀",
+    "ebird": "https://ebird.org/species/flftan1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/tangara-parzudakii.webp",
+      "autor": "Thibaud Aronson",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/67138727",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "xc": "https://xeno-canto.org/97802",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Tersina viridis": {
+    "de": "Schwalbentangare",
+    "zh": "燕嘴唐纳雀",
+    "ebird": "https://ebird.org/species/swatan1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/tersina-viridis.webp",
+      "autor": "Guillermo Debandi",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/197935350",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/64238",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Thamnophilus caerulescens": {
+    "de": "Wechselameisenwürger",
+    "zh": "杂色蚁鵙",
+    "ebird": "https://ebird.org/species/varant1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/thamnophilus-caerulescens.webp",
+      "autor": "no rights reserved",
+      "licencia": "CC0 1.0",
+      "fuente": "https://www.inaturalist.org/photos/208462187",
+      "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "xc": "https://xeno-canto.org/92332",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Thamnophilus palliatus": {
+    "de": "Dunkelmantel-Ameisenwürger",
+    "zh": "栗背蚁鵙",
+    "ebird": "https://ebird.org/species/chbant2?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/thamnophilus-palliatus.webp",
+      "autor": "Bruno Siqueira",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/366400726",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/296711",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "human modified"
+    }
+  },
+  "Thraupis episcopus": {
+    "de": "Bischofstangare",
+    "zh": "灰蓝裸鼻雀",
+    "ebird": "https://ebird.org/species/bugtan?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/thraupis-episcopus.webp",
+      "autor": "Esteban Poveda",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/170988577",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC243187.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/243187",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/92333",
+    "rasgos": {
+      "dieta": "omnivore",
+      "habitat": "forest"
+    }
+  },
+  "Thraupis palmarum": {
+    "de": "Palmentangare",
+    "zh": "棕榈裸鼻雀",
+    "ebird": "https://ebird.org/species/paltan1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/thraupis-palmarum.webp",
+      "autor": "Catalina Ayala",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/486691459",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC243188.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/243188",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/965312",
+    "rasgos": {
+      "dieta": "omnivore",
+      "habitat": "forest"
+    }
+  },
+  "Todirostrum cinereum": {
+    "de": "Graugelb-Todityrann",
+    "zh": "哑霸鹟",
+    "ebird": "https://ebird.org/species/cotfly1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/todirostrum-cinereum.webp",
+      "autor": "no rights reserved",
+      "licencia": "CC0 1.0",
+      "fuente": "https://www.inaturalist.org/photos/424304765",
+      "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251640.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251640",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/37664",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "shrubland"
+    }
+  },
+  "Tolmomyias sulphurescens": {
+    "de": "Olivscheitel-Breitschnabeltyrann",
+    "zh": "黄绿霸鹟",
+    "ebird": "https://ebird.org/species/yeofly1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/tolmomyias-sulphurescens.webp",
+      "autor": "Andrea Gantzer",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/247017924",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250352.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250352",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/764126",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Trichothraupis melanops": {
+    "de": "Schwarzgesichttangare",
+    "zh": "黑脸唐拉格雀",
+    "ebird": "https://ebird.org/species/blgtan1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/trichothraupis-melanops.webp",
+      "autor": "Tom Field",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/588786989",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/628855",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Troglodytes musculus": {
+    "de": "Südlicher Hauszaunkönig",
+    "zh": "南鹪鹩",
+    "ebird": "https://ebird.org/species/houwre4?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/troglodytes-musculus.webp",
+      "autor": "RAP",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/39125096",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/243195"
+  },
+  "Troglodytes solstitialis": {
+    "de": "Andenzaunkönig",
+    "zh": "山鹪鹩",
+    "ebird": "https://ebird.org/species/mouwre1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/troglodytes-solstitialis.webp",
+      "autor": "Gabriel Reinoso Franchino",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/463203403",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251663.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251663",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/9293",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Trogon personatus": {
+    "de": "Maskentrogon",
+    "zh": "美洲咬鹃",
+    "ebird": "https://ebird.org/species/mastro1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/trogon-personatus.webp",
+      "autor": "Thibaud Aronson",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/70271967",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251678.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251678",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/82907",
+    "rasgos": {
+      "dieta": "omnivore",
+      "habitat": "forest"
+    }
+  },
+  "Turdus leucops": {
+    "de": "Blauaugendrossel",
+    "zh": "淡眼鸫",
+    "ebird": "https://ebird.org/species/paethr1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/turdus-leucops.webp",
+      "autor": "Thibaud Aronson",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/215713051",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251708.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251708",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/677096",
+    "rasgos": {
+      "dieta": "frugivore",
+      "habitat": "forest"
+    }
+  },
+  "Turdus nigriceps": {
+    "de": "Andengraudrossel",
+    "zh": "安第斯灰鸫",
+    "ebird": "https://ebird.org/species/slathr2?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/turdus-nigriceps.webp",
+      "autor": "Gonzalo Martinez",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/137986327",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251719.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251719",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/8732",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Tyranniscus cinereiceps": {
+    "de": "Ohrfleck-Kleintyrann",
+    "zh": "灰头小霸鹟",
+    "ebird": "https://ebird.org/species/ashtyr1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/tyranniscus-cinereiceps.webp",
+      "autor": "Cullen Hanks",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/188582072",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "xc": "https://xeno-canto.org/251355"
+  },
+  "Tyrannus melancholicus": {
+    "de": "Trauerkönigstyrann",
+    "zh": "热带王霸鹟",
+    "ebird": "https://ebird.org/species/trokin?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/tyrannus-melancholicus.webp",
+      "autor": "Gonzalo Romero",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/627348688",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251728.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251728",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/91316",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "human modified"
+    }
+  },
+  "Uropsalis lyra": {
+    "de": "Leierschwanz-Nachtschwalbe",
+    "zh": "大燕尾夜鹰",
+    "ebird": "https://ebird.org/species/lytnig1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/uropsalis-lyra.webp",
+      "autor": "hr_dragonfly",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/252934219",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251730.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251730",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/99353",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Vanellus chilensis": {
+    "de": "Bronzekiebitz",
+    "zh": "凤头距翅麦鸡",
+    "ebird": "https://ebird.org/species/soulap1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/vanellus-chilensis.webp",
+      "autor": "Francisco V. Bezerra Neto",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/473406155",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "xc": "https://xeno-canto.org/92610",
+    "rasgos": {
+      "dieta": "omnivore",
+      "habitat": "grassland"
+    }
+  },
+  "Vireo leucophrys": {
+    "de": "Braunkappenvireo",
+    "zh": "褐顶莺雀",
+    "ebird": "https://ebird.org/species/brcvir1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/vireo-leucophrys.webp",
+      "autor": "no rights reserved",
+      "licencia": "CC0 1.0",
+      "fuente": "https://www.inaturalist.org/photos/173356139",
+      "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251742.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251742",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/232168",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Xenops rutilans": {
+    "de": "Strichelscheitel-Baumspäher",
+    "zh": "纵纹翘嘴雀",
+    "ebird": "https://ebird.org/species/strxen1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/xenops-rutilans.webp",
+      "autor": "Cecilia Fer Díaz",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/618253925",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251766.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251766",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/232296",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Xiphorhynchus triangularis": {
+    "de": "Olivrücken-Baumsteiger",
+    "zh": "绿背䴕雀",
+    "ebird": "https://ebird.org/species/olbwoo1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/xiphorhynchus-triangularis.webp",
+      "autor": "avocat",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/224914171",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251789.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251789",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/814298",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Zentrygon frenata": {
+    "de": "Zügeltaube",
+    "zh": "白喉鹑鸠",
+    "ebird": "https://ebird.org/species/wtqdov1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/zentrygon-frenata.webp",
+      "autor": "Derek Spencer",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/469422522",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC250869.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/250869",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/7875",
+    "rasgos": {
+      "dieta": "omnivore",
+      "habitat": "forest"
+    }
+  },
+  "Zimmerius viridiflavus": {
+    "de": "Gelbstreif-Kleintyrann",
+    "zh": "秘鲁小霸鹟",
+    "ebird": "https://ebird.org/species/pertyr1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/zimmerius-viridiflavus.webp",
+      "autor": "Thibaud Aronson",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/77136152",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "xc": "https://xeno-canto.org/922956",
+    "rasgos": {
+      "dieta": "invertivore",
+      "habitat": "forest"
+    }
+  },
+  "Zonotrichia capensis": {
+    "de": "Morgenammer",
+    "zh": "红领带鹀",
+    "ebird": "https://ebird.org/species/rucspa1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/zonotrichia-capensis.webp",
+      "autor": "Esteban Poveda",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://www.inaturalist.org/photos/112179431",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "audio": {
+      "archivo": "audio/XC251798.mp3",
+      "autor": "Niels Krabbe",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "https://xeno-canto.org/251798",
+      "origen": "Ecuador"
+    },
+    "xc": "https://xeno-canto.org/9766",
+    "rasgos": {
+      "dieta": "omnivore",
+      "habitat": "shrubland"
+    }
+  }
+}
