@@ -229,7 +229,7 @@ window.TextosBosque = {
     "我们将如何开展后续监测",
   ],
   learningText: [
-    "También buscamos mejorar la identificación de las aves de estos bosques. Con el *aprendizaje activo* podremos dar prioridad a las grabaciones que más conviene revisar, por ejemplo, aquellas en las que los modelos confunden dos cantos parecidos. Con el *aprendizaje por transferencia* usaremos ejemplos locales ya revisados para adaptar un modelo a las voces de las aves y a los sonidos de fondo de ambos bosques. Para comprobar si mejora, evaluaremos sus aciertos y errores con grabaciones distintas de las que usamos para ajustarlo.",
+    "También buscamos optimizar la identificación de las aves de estos bosques. Con el *aprendizaje activo* podremos dar prioridad a las grabaciones que más conviene revisar, por ejemplo, aquellas en las que los modelos confunden dos cantos parecidos. Con el *aprendizaje por transferencia* usaremos ejemplos locales ya revisados para adaptar un modelo a las voces de las aves y a los sonidos de fondo de ambos bosques. Para comprobar si mejora, evaluaremos sus aciertos y errores con grabaciones distintas de las que usamos para ajustarlo.",
     "We also want to improve how we identify the birds of these forests. With *active learning*, we can give priority to recordings that most need review, such as those where the models confuse two similar songs. With *transfer learning*, we will use local recordings we have already reviewed to adapt a model to the birds’ voices and the background sounds of both forests. To see whether it improves, we will check its identifications against recordings that were not used to adjust it.",
     "Wir wollen auch die Bestimmung der Vögel in diesen Wäldern verbessern. Mit *aktivem Lernen* können wir Aufnahmen vorrangig prüfen, bei denen sich ein genaueres Hinhören lohnt, etwa wenn die Modelle zwei ähnliche Gesänge verwechseln. Beim *Transferlernen* nutzen wir bereits geprüfte Beispiele aus der Region, um ein Modell an die Vogelstimmen und Hintergrundgeräusche beider Wälder anzupassen. Ob es dadurch zuverlässiger wird, prüfen wir anhand seiner richtigen und falschen Zuordnungen auf anderen Aufnahmen als denen, mit denen wir es angepasst haben.",
     "我们也希望能更准确地辨认这两片森林的鸟类。通过*主动学习*，我们可以优先复核最需要细听的录音，例如模型容易混淆两种相似鸟鸣的情况。通过*迁移学习*，我们会利用已复核的本地样本，让模型适应两片森林里的鸟声和背景音。为了检验识别效果是否改善，我们会用另一批未参与模型调整的录音，核对它识别正确和出错的情况。",
@@ -367,10 +367,10 @@ window.TextosBosque = {
     "鸟种档案中的每一行，都代表在录音中确认该鸟种的一次记录。如果档案列出三个片段，就说明在三个不同片段中都辨认出了这种鸟。同一只鸟可能多次鸣叫，因此这个数字无法说明森林里有多少只鸟。",
   ],
   mediaText: [
-    "Las fotografías y las grabaciones de referencia ayudan a reconocer el aspecto, los cantos y las llamadas de cada especie. Cada recurso indica su autor y su licencia. Cuando hay un audio del propio monitoreo disponible, se puede escuchar junto al registro que indica dónde y cuándo se grabó.",
-    "The reference photographs and recordings help you recognise each species by its appearance, songs and calls. Each item lists its creator and licence. When audio from the monitoring itself is available, you can listen to it alongside the record showing where and when it was recorded.",
-    "Die Referenzfotos und Tonaufnahmen helfen dabei, jede Art an ihrem Aussehen, ihrem Gesang und ihren Rufen zu erkennen. Bei jedem Beitrag sind Urheber und Lizenz angegeben. Wenn eine Aufnahme aus unserem Monitoring verfügbar ist, können Sie sie beim zugehörigen Eintrag anhören und erfahren dort, wo und wann sie entstanden ist.",
-    "参考照片和录音有助于了解每种鸟的外形、歌声和叫声。每份资料都注明了作者和使用许可。如果有本次监测的现场录音，你可以在相应记录旁收听，并查看录音的地点和时间。",
+    "Las fotografías y las grabaciones de referencia ayudan a reconocer el aspecto, los cantos y las llamadas de cada especie. Cada recurso indica su autor y su licencia.",
+    "The reference photographs and recordings help you recognise each species by its appearance, songs and calls. Each item lists its creator and licence.",
+    "Die Referenzfotos und Tonaufnahmen helfen dabei, jede Art an ihrem Aussehen, ihrem Gesang und ihren Rufen zu erkennen. Bei jedem Beitrag sind Urheber und Lizenz angegeben.",
+    "参考照片和录音有助于了解每种鸟的外形、歌声和叫声。每份资料都注明了作者和使用许可。",
   ],
   top: ["Volver al inicio", "Back to top", "Zum Seitenanfang", "返回顶部"],
   speciesCard: [
