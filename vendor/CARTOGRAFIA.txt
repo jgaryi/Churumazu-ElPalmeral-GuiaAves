@@ -1,0 +1,12 @@
+Relieve local y cartografía de referencia
+
+relieve.webp es un mapa preparado para este inventario a partir de un modelo de elevación y datos vectoriales. La forma del relieve y las curvas a intervalos de 100 m se derivan de Terrain Tiles (Mapzen), consultado el 3 de diciembre de 2026. Datos globales SRTM y GMTED2010 por cortesía del U.S. Geological Survey. La coloración y el sombreado se elaboraron para esta guía.
+https://registry.opendata.aws/terrain-tiles/
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+
+Caminos, cursos de agua y topónimos © colaboradores de OpenStreetMap. Datos bajo Open Database License (ODbL) 1.0. La imagen incorpora una representación cartográfica de los datos públicos. Recorte consultado: -75.57,-10.69,-75.37,-10.52 (oeste, sur, este, norte). La capa de calles en línea usa las teselas estándar de OpenStreetMap con atribución en el mapa.
+https://www.openstreetmap.org/copyright
+https://api.openstreetmap.org/api/0.6/map?bbox=-75.57,-10.69,-75.37,-10.52
+
+Las coordenadas de puntos provienen del proyecto. Se conservaron las UTM originales. Para convertirlas a longitud y latitud se asumió WGS 84, UTM zona 18, hemisferio sur (EPSG:32718 a EPSG:4326). La letra L indica la banda de latitud.
+https://epsg.io/32718
