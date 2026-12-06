@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="es-PE">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>
+      Aves del Bosque de Churumazú y El Palmeral · Inventario acústico
+    </title>
+    <meta
+      name="description"
+      content="Guía de las aves confirmadas mediante monitoreo acústico en el Bosque de Churumazú y El Palmeral, Perú. Explora sus fichas, registros y puntos de escucha."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_PE" />
+    <meta
+      property="og:title"
+      content="Aves del Bosque de Churumazú y El Palmeral"
+    />
+    <meta
+      property="og:description"
+      content="Una guía de campo con las especies confirmadas, sus registros acústicos y un mapa de los puntos de escucha."
+    />
+    <meta
+      property="og:url"
+      content="https://jgaryi.github.io/churumazu-palmeral-aves/"
+    />
+    <meta
+      property="og:image"
+      content="https://jgaryi.github.io/churumazu-palmeral-aves/portada.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Trogón enmascarado posado en una rama. Foto de Thibaud Aronson."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#193e32" />
+    <link rel="icon" href="./marca.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./vendor/leaflet.css" />
+    <link rel="stylesheet" href="./estilo.css" />
+    <link rel="stylesheet" href="./mapa.css" />
+    <script defer src="./vendor/leaflet.js"></script>
+    <script defer src="./idiomas.js"></script>
+    <script defer src="./datos/limites.js"></script>
+    <script defer src="./mapa.js"></script>
+    <script defer src="./datos/inventario.js"></script>
+    <script defer src="./datos/audios-calidad.js"></script>
+    <script defer src="./guia.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#aves" data-t="skip">Saltar a las especies</a>
+    <header class="mast">
+      <div class="wrap mast-in">
+        <div class="mast-brand">
+          <a
+            class="ecosonus-link"
+            href="https://www.ecosonus.org/"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><img
+              src="./identidad/ecosonus.webp"
+              width="2048"
+              height="308"
+              alt="Ecosonus" /></a
+          ><a class="brand" href="#inicio" data-t="brand">Aves del bosque</a>
+        </div>
+        <nav class="top-nav" aria-label="Navegación" data-aria="navigation">
+          <a href="#bosques" data-t="forestsNav">Los bosques</a>
+          <a href="#aves" data-t="guide">Guía de aves</a>
+          <a href="#mapa" data-t="map">Mapa</a>
+          <a href="#metodo" data-t="method">Método</a>
+          <a href="#nosotros" data-t="about">Sobre nosotros</a>
+        </nav>
+        <label class="lang"
+          ><span aria-hidden="true">◎</span
+          ><span class="sr" data-t="lang">Idioma</span
+          ><select id="idioma">
+            <option value="es">Español</option>
+            <option value="en">English</option>
+            <option value="de">Deutsch</option>
+            <option value="zh">简体中文</option>
+          </select></label
+        >
+      </div>
+    </header>
+    <main id="inicio">
+      <section class="local-preview wrap" id="local-lector" hidden>
+        <h2 data-t="localTitle">Abrir el inventario en tu computadora</h2>
+        <p data-t="localPick">
+          Elige los cuatro archivos de la carpeta datos para ver la guía. Se
+          leen en tu navegador.
+        </p>
+        <p class="local-files">
+          especies.csv · registros.csv · fichas.json · puntos.json
+        </p>
+        <label
+          ><span class="sr" data-t="localPick"
+            >Elegir los archivos de datos</span
+          ><input type="file" id="local-files" accept=".csv,.json" multiple
+        /></label>
+        <div role="status" id="local-status"></div>
+      </section>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="markline"></span
+            ><span data-t="heroK"
+              >Inventario inicial de aves · Oxapampa, Perú</span
+            >
+          </p>
+          <h1>
+            <span data-t="forest">Bosque de</span> <strong>Churumazú</strong>
+            <span data-t="and">y</span> <em>El Palmeral</em>
+          </h1>
+          <p class="intro" data-t="intro">
+            Una guía de las aves que se escuchan en estos bosques. Explora las
+            especies y descubre en qué puntos quedó registrada cada una.
+          </p>
+          <div class="actions">
+            <a class="btn" href="#aves" data-t="explore">Explorar las aves</a
+            ><a class="quiet" href="#mapa" data-t="viewMap">Ver el mapa</a>
+          </div>
+        </div>
+        <figure id="portada">
+          <img
+            id="hero-img"
+            src="./fotos/trogon-personatus.webp"
+            alt="Trogon personatus"
+            width="1024"
+            height="683"
+            fetchpriority="high"
+          />
+          <figcaption>
+            <div class="hero-caption">
+              <b id="hero-name">Trogón Enmascarado</b
+              ><i id="hero-science">Trogon personatus</i>
+            </div>
+            <small id="hero-credit"
+              ><a
+                href="https://www.inaturalist.org/photos/70271967"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Thibaud Aronson</a
+              >
+              ·
+              <a
+                href="https://creativecommons.org/licenses/by-sa/4.0/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >CC BY-SA 4.0</a
+              ></small
+            >
+          </figcaption>
+        </figure>
+      </section>
+      <div class="campaign">
+        <div class="wrap campaign-line">
+          <strong data-t="recDates">Fechas de grabación</strong
+          ><span id="fechas-grabacion">24 de set. – 27 de oct. de 2026</span>
+        </div>
+      </div>
+      <div class="statband">
+        <dl class="wrap stats">
+          <div>
+            <dt data-t="speciesStat">Especies confirmadas</dt>
+            <dd id="s-species">—</dd>
+          </div>
+          <div>
+            <dt data-t="familyStat">Familias de aves</dt>
+            <dd id="s-family">—</dd>
+          </div>
+          <div>
+            <dt data-t="pointsStat">Puntos de escucha</dt>
+            <dd id="s-points">—</dd>
+          </div>
+          <div>
+            <dt>
+              <a href="#conservacion" data-t="vuStat">Especies vulnerables</a>
+            </dt>
+            <dd id="s-vu">—</dd>
+            <small data-t="vuScale">VU · UICN mundial</small>
+          </div>
+          <div>
+            <dt data-t="effortStat">Esfuerzo acústico · horas grabadas</dt>
+            <dd id="s-horas">990</dd>
+          </div>
+        </dl>
+      </div>
+      <div id="error" role="alert" hidden></div>
+      <noscript
+        ><p>Activa JavaScript para explorar las fichas y el mapa.</p></noscript
+      >
+      <section
+        id="bosques"
+        class="wrap section bosques"
+        aria-labelledby="historia-titulo"
+      >
+        <p class="eyebrow">
+          <span class="markline"></span
+          ><span data-t="forestsNav">Los bosques</span>
+        </p>
+        <h2 id="historia-titulo" data-t="storyTitle">
+          Escuchar los bosques de Chontabamba
+        </h2>
+        <p class="story-lead" data-t="storyLead">
+          En los senderos de Oxapampa, a veces el primer encuentro con un ave es
+          un canto que llega desde la neblina. Vale la pena detenerse y
+          escucharlo hasta el final. Dos áreas de conservación privadas de
+          Chontabamba invitan a hacer esa pausa.
+        </p>
+        <div class="forest-stories">
+          <article>
+            <h3>Bosque de Churumazú</h3>
+            <p data-t="churuStory">
+              En Churumazú, el sendero se abre paso entre helechos
+              arborescentes, nogales y orquídeas. Esta área de conservación
+              privada protege catorce hectáreas de bosque montano. Quienes la
+              cuidan también recuperan áreas degradadas y acompañan a visitantes
+              que llegan a observar aves. Bajo el dosel, seguir con el oído una
+              llamada es una buena manera de empezar la caminata.
+            </p>
+            <img
+              class="forest-photo"
+              src="./bosques/churumazu.webp"
+              alt="Vista desde el suelo hacia el tronco y el dosel del Bosque de Churumazú"
+              data-alt="churuAlt"
+              width="1079"
+              height="1317"
+              loading="lazy"
+              decoding="async"
+            />
+            <a
+              href="https://bosquedechurumazu.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-t="churuVisit"
+              >Conocer el Bosque de Churumazú</a
+            >
+          </article>
+          <article>
+            <h3>El Palmeral</h3>
+            <p data-t="palmeralStory">
+              El Palmeral toma su nombre del basanco, una palmera que da
+              alimento a aves y otros animales del bosque de neblina. Aquí se
+              conservan diez hectáreas y se vuelven a plantar árboles nativos en
+              zonas antes deforestadas. En las caminatas de interpretación, la
+              historia del bosque se cuenta también mirando hacia arriba, desde
+              el tronco de un basanco hasta las aves que se acercan a su copa.
+            </p>
+            <img
+              class="forest-photo"
+              src="./bosques/el-palmeral.webp"
+              alt="Palmeras de El Palmeral con montañas al fondo"
+              data-alt="palmeralAlt"
+              width="541"
+              height="670"
+              loading="lazy"
+              decoding="async"
+            />
+            <a
+              href="https://www.elpalmeral.pe/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-t="palmeralVisit"
+              >Conocer El Palmeral</a
+            >
+          </article>
+        </div>
+      </section>
+      <section class="wrap section" id="aves">
+        <p class="eyebrow">
+          <span class="markline"></span><span data-t="guide">Guía de aves</span>
+        </p>
+        <div class="sec-header">
+          <h2 data-t="confirmed">Especies confirmadas</h2>
+        </div>
+        <p class="section-note" data-t="guideNote">
+          Busca un ave por su nombre, escucha su voz y descubre en qué puntos se
+          registró.
+        </p>
+        <div class="catalog-notes">
+          <section id="conservacion" aria-labelledby="vu-titulo">
+            <h3 id="vu-titulo" data-t="vuHeading">Estado de conservación</h3>
+            <p>
+              <span data-t="vuExplain">El indicador «Especies vulnerables» al inicio de la página cuenta las especies del inventario que figuran en la categoría Vulnerable (VU) de la Lista Roja mundial de la UICN.</span>
+              <span id="cobertura-uicn" data-t="vuInitial">Entre las especies para las que pudimos verificar una evaluación, ninguna figura en esa categoría.</span>
+            </p>
+            <p class="refs">
+              <a
+                href="https://doi.org/10.15468/0qnb58"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-t="vuSource"
+                >Consultar la fuente de la UICN en GBIF</a
+              >
+            </p>
+          </section>
+          <section aria-labelledby="medios-titulo">
+            <h3 id="medios-titulo" data-t="mediaTitle">Fotografías y sonidos</h3>
+            <p data-t="mediaText">
+              Las fotografías y las grabaciones de referencia ayudan a reconocer el
+              aspecto, los cantos y las llamadas de cada especie. Cada recurso
+              indica su autor y su licencia. Cuando hay un audio del propio
+              monitoreo disponible, se puede escuchar junto al registro que indica
+              dónde y cuándo se grabó.
+            </p>
+            <p class="refs">
+              <a
+                href="https://www.birds.cornell.edu/clementschecklist/download/"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-t="taxSource"
+                >Taxonomía eBird/Clements</a
+              ><a href="./datos/FUENTES.txt" data-t="sources"
+                >Fuentes y créditos</a
+              >
+            </p>
+          </section>
+        </div>
+        <div class="filters">
+          <label
+            ><span data-t="search">Buscar un ave</span
+            ><span class="input-icon"
+              ><span aria-hidden="true">⌕</span
+              ><input
+                id="buscar"
+                type="search"
+                data-ph="searchHint"
+                placeholder="Nombre común o científico" /></span
+          ></label>
+          <label
+            ><span data-t="family">Familia</span
+            ><select id="familia"></select
+          ></label>
+          <label
+            ><span data-t="point">Punto de escucha</span
+            ><select id="punto"></select
+          ></label>
+        </div>
+        <div class="resultbar">
+          <span id="resultados" role="status" aria-live="polite"></span
+          ><label
+            ><input id="solo-audio" type="checkbox" /><span data-t="withAudio"
+              >Con audio reproducible</span
+            ></label
+          ><button
+            class="link"
+            id="limpiar"
+            type="button"
+            hidden
+            data-t="reset"
+          >
+            Limpiar filtros
+          </button>
+        </div>
+        <div id="catalogo" class="grid"></div>
+        <div id="vacio" class="empty" hidden data-t="empty">
+          Ninguna especie coincide con estos filtros.
+        </div>
+        <div class="more">
+          <button class="outline" type="button" id="mas" hidden data-t="more">
+            Mostrar más especies
+          </button>
+        </div>
+      </section>
+      <section id="mapa" class="map-section">
+        <div class="wrap section">
+          <p class="eyebrow">
+            <span class="markline"></span
+            ><span data-t="territory">Territorio</span>
+          </p>
+          <h2 data-t="pointsTitle">Puntos de escucha</h2>
+          <p class="section-note" data-t="mapNote">
+            Acércate a los puntos para distinguirlos. Selecciona uno para ver
+            qué especies tienen registros allí.
+          </p>
+          <div
+            id="mapa-interactivo"
+            role="region"
+            aria-label="Mapa de puntos de escucha"
+            data-aria="pointsTitle"
+          ></div>
+          <div id="lista-puntos"></div>
+        </div>
+      </section>
+      <section class="wrap section method" id="metodo">
+        <div>
+          <p class="eyebrow">
+            <span class="markline"></span><span data-t="method">Método</span>
+          </p>
+          <h2 data-t="methodTitle">Cómo se construyó el inventario</h2>
+          <figure class="method-photo">
+            <img
+              src="./bosques/instalacion-audiomoth.webp"
+              width="1600"
+              height="1200"
+              loading="lazy"
+              decoding="async"
+              alt="Una persona fija una grabadora AudioMoth al tronco de un árbol en el bosque."
+              data-alt="recorderAlt"
+            />
+            <figcaption data-t="recorderCaption">Instalación de una grabadora AudioMoth. Foto: Ecosonus.</figcaption>
+          </figure>
+        </div>
+        <div class="method-body">
+          <p data-t="inventoryIntro" data-rich>
+            Este inventario es una <strong>evaluación inicial de las aves del
+            Bosque de Churumazú y El Palmeral</strong>. Entre el 24 de septiembre
+            y el 27 de octubre de 2026, reunimos 990 horas de grabación en nueve
+            puntos de escucha. A partir de esas grabaciones, confirmamos la
+            presencia de 161 especies de aves.
+          </p>
+          <h3 data-t="review">Cómo identificamos a las aves</h3>
+          <p data-t="reviewText">
+            Analizamos las grabaciones del bosque con BirdNET y Perch, dos modelos
+            que reconocen cantos y llamadas de aves. Los modelos señalaron en qué
+            momentos se oía un posible canto o llamada y sugirieron de qué especie
+            podía tratarse.
+          </p>
+          <p data-t="clipText" data-rich>
+            Para comprobar esas sugerencias, escuchamos <strong>fragmentos</strong>
+            de las grabaciones. Un fragmento es un recorte breve que permite oír el
+            canto junto con los sonidos del bosque que lo rodean. Elegimos tanto los
+            fragmentos en los que ambos modelos sugerían la misma especie como
+            aquellos en los que uno de ellos le daba una puntuación alta.
+          </p>
+          <p data-t="reviewResults">
+            Escuchamos 525 fragmentos y en 278 pudimos confirmar qué especie se oía.
+            En la ficha de cada ave encontrarás únicamente sus registros
+            confirmados, con su fecha, hora y punto de escucha. Si la ficha muestra
+            un solo punto, ese es el lugar donde logramos identificar al ave durante
+            el monitoreo. El ave también pudo estar en otros puntos y pasar
+            inadvertida para los modelos si su canto se oía débil o se mezclaba con
+            otros sonidos del bosque.
+          </p>
+          <h3 data-t="reading">Cómo leer los registros</h3>
+          <p data-t="readingText">
+            Cada fila de una ficha corresponde a una ocasión en que se confirmó la
+            especie en una grabación. Si una ficha reúne tres fragmentos,
+            significa que se reconoció a esa especie en tres fragmentos distintos.
+            Una misma ave pudo vocalizar varias veces, por lo que ese conteo no
+            permite saber cuántos individuos había en el bosque.
+          </p>
+        </div>
+      </section>
+      <section id="seguimiento" class="followup-section" aria-labelledby="seguimiento-titulo">
+        <div class="wrap section followup-inner">
+          <h2 id="seguimiento-titulo" data-t="nextMethods">Cómo daremos seguimiento al inventario</h2>
+          <p data-t="followUpText" data-rich>
+            Planeamos repetir el monitoreo acústico en <strong>distintas épocas
+            del año</strong> para comparar qué especies se escuchan en cada época
+            y ampliar esta primera evaluación.
+          </p>
+          <p data-t="learningText" data-rich>
+            También buscamos mejorar la identificación de las aves de estos
+            bosques. Con el <em>aprendizaje activo</em> podremos dar prioridad a
+            las grabaciones que más conviene revisar, por ejemplo, aquellas en las
+            que los modelos confunden dos cantos parecidos. Con el <em>aprendizaje
+            por transferencia</em> usaremos ejemplos locales ya revisados para
+            adaptar un modelo a las voces de las aves y a los sonidos de fondo de
+            ambos bosques. Para comprobar si mejora, evaluaremos sus aciertos y
+            errores con grabaciones distintas de las que usamos para ajustarlo.
+          </p>
+          <figure class="spectrogram">
+            <picture>
+              <source media="(max-width: 600px)" srcset="./bosques/sonograma-saltador-movil.webp" width="736" height="424" />
+              <img src="./bosques/sonograma-saltador.webp" width="1600" height="464"
+                loading="lazy" decoding="async" data-alt="spectrogramAlt"
+                alt="Sonograma de ocho segundos con grupos de trazos claros que suben y bajan de frecuencia." />
+            </picture>
+            <figcaption>
+              <span data-t="spectrogramCaption">Sonograma de una grabación de referencia del saltador de garganta anteada en Ecuador. Se lee de izquierda a derecha. Los sonidos más agudos aparecen más arriba.</span>
+              <a href="https://xeno-canto.org/989975" target="_blank" rel="noopener noreferrer" data-t="recordingBy">Grabación de Edoardo</a>
+              · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section
+        class="about-section"
+        id="nosotros"
+        aria-labelledby="sobre-titulo"
+      >
+        <div class="wrap section about-layout">
+          <div class="about-brand">
+            <h2 id="sobre-titulo" data-t="about">Sobre nosotros</h2>
+            <a
+              class="ecosonus-link"
+              href="https://www.ecosonus.org/"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><img
+                src="./identidad/ecosonus.webp"
+                width="2048"
+                height="308"
+                alt="Ecosonus"
+            /></a>
+            <figure class="team-photo">
+              <img src="./bosques/equipo-churumazu-palmeral.webp" width="800" height="1066"
+                loading="lazy" decoding="async" data-alt="teamAlt"
+                alt="Cuatro personas posan juntas entre las palmeras del bosque." />
+              <figcaption data-t="teamCaption">El propietario del Bosque de Churumazú y la propietaria de El Palmeral junto a los cofundadores de Ecosonus.</figcaption>
+            </figure>
+          </div>
+          <div class="about-copy">
+            <p data-t="aboutWork">
+              En Ecosonus trabajamos con comunidades indígenas y locales de
+              América Latina para conocer y cuidar la biodiversidad de sus
+              territorios. Instalamos sensores que graban los sonidos del bosque,
+              usamos inteligencia artificial para reconocer vocalizaciones de
+              especies y combinamos esos registros con modelos propios, mapas e
+              imágenes satelitales. También formamos a quienes recogen e
+              interpretan los datos.
+            </p>
+            <p data-t="aboutTour">
+              En el Bosque de Churumazú y El Palmeral, en Oxapampa, preparamos
+              esta guía para quienes visitan los bosques y para los guías locales
+              que acompañan sus recorridos. Antes de salir, puedes elegir una de
+              las aves registradas en el lugar y escuchar su canto. Ya en el
+              sendero, haz una pausa con tu guía e intenta distinguir ese sonido
+              entre los demás. A veces, el canto permite reconocer a un ave que
+              permanece oculta entre las hojas.
+            </p>
+            <p data-t="aboutSupport">
+              Elaboramos esta guía de aves para promover el ecoturismo y
+              aviturismo en Oxapampa con el apoyo del Ministerio de Comercio
+              Exterior y Turismo del Perú (MINCETUR).
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <div class="foot-project">
+          <a
+            class="ecosonus-link"
+            href="https://www.ecosonus.org/"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><img
+              src="./identidad/ecosonus.webp"
+              width="2048"
+              height="308"
+              alt="Ecosonus"
+          /></a>
+          <div>
+            <strong
+              >Bosque de Churumazú <span data-t="and">y</span> El
+              Palmeral</strong
+            ><span data-t="initial">Inventario inicial de aves</span>
+          </div>
+        </div>
+        <div class="sponsor">
+          <span data-t="supported">Con el apoyo de MINCETUR</span
+          ><a
+            href="https://www.gob.pe/mincetur"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><img
+              src="./identidad/mincetur.jpeg"
+              width="448"
+              height="83"
+              alt="Ministerio de Comercio Exterior y Turismo del Perú"
+              loading="lazy"
+          /></a>
+        </div>
+        <div class="foot-meta">
+          <div>
+            <span data-t="updated">Actualización</span> ·
+            <time id="fecha-actualizacion" datetime="2026-12-05"
+              >5 de diciembre de 2026</time
+            >
+          </div>
+          <a href="#inicio" data-t="top">Volver al inicio</a>
+        </div>
+      </div>
+    </footer>
+    <dialog id="ficha" aria-labelledby="ficha-nombre">
+      <div class="dialog-top">
+        <span data-t="speciesCard">Ficha de especie</span
+        ><button
+          id="cerrar"
+          type="button"
+          data-aria="close"
+          aria-label="Cerrar"
+          autofocus
+        >
+          ×
+        </button>
+      </div>
+      <div id="ficha-contenido"></div>
+    </dialog>
+  </body>
+</html>
