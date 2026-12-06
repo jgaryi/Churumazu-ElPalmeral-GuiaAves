@@ -4,7 +4,7 @@ Datos locales: archivo review_results.csv entregado por el proyecto. Se incluyer
 
 Instalación de una grabadora AudioMoth. Foto: Ecosonus. Archivo: bosques/instalacion-audiomoth.webp.
 Fotografía del propietario del Bosque de Churumazú, de la propietaria de El Palmeral y de los cofundadores de Ecosonus, facilitada por el proyecto. Archivo: bosques/equipo-churumazu-palmeral.webp.
-Sonograma del saltador de garganta anteada (Saltator maximus), calculado a partir de los segundos 1 a 9 de la grabación de referencia XC989975, de Ecuador. Autor de la grabación: Edoardo. https://xeno-canto.org/989975 · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ . Archivos: bosques/sonograma-saltador.webp y bosques/sonograma-saltador-movil.webp.
+Sonograma de Arremon brunneinucha. Fuente: grabación del proyecto. Sonograma de los diez segundos de audio del registro CPB013 (punto P06, 8 de octubre de 2026); archivo original en audio/local/matorralero-de-gorro-castano.wav. Imagen en bosques/sonograma-arremon-brunneinucha.webp.
 
 Nombres y familias: eBird/Clements v2026. Extracción: 3 de diciembre de 2026.
 La API de eBird marcó 2026.0 como versión vigente: https://api.ebird.org/v2/ref/taxonomy/versions

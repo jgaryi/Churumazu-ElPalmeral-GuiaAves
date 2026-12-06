@@ -3,7 +3,7 @@
 // Categorías mundiales de la Lista Roja publicadas por la UICN en GBIF, consulta 2026-12-04.
 // https://doi.org/10.15468/0qnb58 . Cada entrada enlaza a la evaluación concreta.
 window.InventarioBosque = {
-  actualizacion: "2026-12-05",
+  actualizacion: "2026-12-06",
   horasGrabadas: 990,
   periodosGrabacion: [["2026-09-24", "2026-10-27"]],
   // La referencia sustitutiva se aplica solo al enlace anterior indicado.
