@@ -271,7 +271,7 @@ window.TextosBosque = {
     "四个人在森林的棕榈树间合影。",
   ],
   teamCaption: [
-    "El propietario del Bosque de Churumazú y la propietaria de El Palmeral junto a los cofundadores de Ecosonus.",
+    "El propietario del Bosque de Churumazú, Eduardo Jackson, y la propietaria de El Palmeral, Patricia Reyna Sánchez-Aizcorbe, junto a los cofundadores de Ecosonus, Jaqueline Garcia Yi y Hendrik Walcher.",
     "The owners of Bosque de Churumazú and El Palmeral with the co-founders of Ecosonus.",
     "Der Eigentümer des Bosque de Churumazú und die Eigentümerin von El Palmeral mit den Mitgründern von Ecosonus.",
     "Bosque de Churumazú 和 El Palmeral 的两位林地主与 Ecosonus 的联合创始人合影。",

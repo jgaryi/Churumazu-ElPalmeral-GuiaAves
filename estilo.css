@@ -128,23 +128,11 @@ input:focus-visible {
   letter-spacing: 0.13em;
   color: #455b40;
 }
-.markline,
-:is(.forest-stories, .method-body, .inside) h3::before {
+.markline {
   width: 28px;
   height: 2px;
   flex: 0 0 28px;
   background: var(--section-accent);
-}
-/* La misma raya acompaña los subtítulos editoriales y los de las fichas. */
-:is(.forest-stories, .method-body, .inside) h3 {
-  display: flex;
-  align-items: baseline;
-  gap: 0.75rem;
-}
-:is(.forest-stories, .method-body, .inside) h3::before {
-  content: "";
-  align-self: flex-start;
-  margin-top: 0.57em;
 }
 .hero h1 {
   font: normal clamp(3rem, 4.55vw, 5.25rem) / 0.99 var(--serif);
@@ -493,8 +481,10 @@ noscript p {
   height: auto;
   border-radius: 0.45rem;
 }
+.section-note[data-t="mapNote"] {
+  max-width: none;
+}
 .catalog-media-note {
-  max-width: 76ch;
   margin: 0 0 1.5rem;
   color: var(--muted);
 }
