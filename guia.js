@@ -231,10 +231,6 @@
     const vu = evaluadas.filter((fila) => fila.categoria === "VU").length;
     $("s-vu").textContent =
       evaluadas.length || !publicas.size ? String(vu) : "—";
-    $("cobertura-uicn").textContent =
-      evaluadas.length > 0 && vu === 0
-        ? t("vuInitial")
-        : txt("vuCoverage", { n: evaluadas.length, total: publicas.size });
   }
   function options(id, data, label) {
     const select = $(id);
@@ -495,15 +491,18 @@
       el("i", s.cientifico, "scientific"),
     );
     const evaluacion = inventario.conservacion[s.cientifico];
+    const juntoAFoto = s.foto && (evaluacion || s.nota || s.rasgos);
+    const resumen = juntoAFoto ? el("div", undefined, "species-summary") : box;
+    const descripcion = juntoAFoto ? el("div", undefined, "species-description") : box;
     if (evaluacion) {
       const fuente = el("p", undefined, "subtle");
       fuente.append(
         enlace(t("redList") + " · " + evaluacion.categoria, evaluacion.url),
       );
-      box.append(fuente);
+      descripcion.append(fuente);
     }
     if (s.nota)
-      box.append(
+      descripcion.append(
         el(
           "p",
           s.cientifico === "Ocreatus underwoodii" ? t("split") : s.nota,
@@ -519,10 +518,10 @@
       if (s.foto.tipo === "ilustracion") c.append(t("refIllustration") + " · ");
       c.append(credit(s.foto));
       fig.append(img, c);
-      box.append(fig);
+      resumen.append(fig);
     }
     if (s.rasgos) {
-      box.append(el("h3", t("traits")));
+      descripcion.append(el("h3", t("traits")));
       const traits = el("div", undefined, "traits");
       traits.append(
         el(
@@ -537,7 +536,11 @@
           "https://doi.org/10.6084/m9.figshare.16586228.v7",
         ),
       );
-      box.append(traits);
+      descripcion.append(traits);
+    }
+    if (juntoAFoto) {
+      resumen.append(descripcion);
+      box.append(resumen);
     }
     box.append(el("h3", t("evidence")));
     const wrap = el("div", undefined, "table-scroll"),
