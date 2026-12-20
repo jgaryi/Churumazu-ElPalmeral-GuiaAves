@@ -154,7 +154,7 @@
   }
   function portada() {
     const s =
-      publicas.get("Trogon personatus") ||
+      publicas.get("Iridosornis analis") ||
       [...publicas.values()].find((item) => item.foto);
     if (!s?.foto) {
       $("portada").hidden = true;

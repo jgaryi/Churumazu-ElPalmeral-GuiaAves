@@ -319,10 +319,10 @@ window.TextosBosque = {
     "El Palmeral 的棕榈树与远处的山脉",
   ],
   inventoryIntro: [
-    "Este inventario es una **evaluación inicial de las aves del Bosque de Churumazú y El Palmeral**. Entre el 24 de septiembre y el 27 de octubre de 2026, reunimos 990 horas de grabación en nueve puntos de escucha. A partir de esas grabaciones, confirmamos la presencia de 161 especies de aves.",
-    "This inventory is an **initial assessment of the birds of Bosque de Churumazú and El Palmeral**. Between 24 September and 27 October 2026, we collected 990 hours of recordings at nine listening points. From those recordings, we confirmed the presence of 161 bird species.",
-    "Dieses Inventar ist eine **erste Bestandsaufnahme der Vogelwelt im Bosque de Churumazú und in El Palmeral**. Vom 24. September bis zum 27. Oktober 2026 haben wir an neun Standorten insgesamt 990 Stunden Ton aufgenommen. Anhand dieser Aufnahmen konnten wir 161 Vogelarten nachweisen.",
-    "这份名录是对 **Bosque de Churumazú 和 El Palmeral 两片森林鸟类的初步调查**。2026 年 9 月 24 日至 10 月 27 日，我们在九个监听点采集了 990 小时的录音，从中确认了 161 种鸟类。",
+    "Este inventario es una **evaluación inicial de las aves del Bosque de Churumazú y El Palmeral**. Entre el 24 de septiembre y el 27 de octubre de 2026, reunimos 990 horas de grabación en nueve puntos de escucha. A partir de esas grabaciones, confirmamos la presencia de 62 especies de aves.",
+    "This inventory is an **initial assessment of the birds of Bosque de Churumazú and El Palmeral**. Between 24 September and 27 October 2026, we collected 990 hours of recordings at nine listening points. From those recordings, we confirmed the presence of 62 bird species.",
+    "Dieses Inventar ist eine **erste Bestandsaufnahme der Vogelwelt im Bosque de Churumazú und in El Palmeral**. Vom 24. September bis zum 27. Oktober 2026 haben wir an neun Standorten insgesamt 990 Stunden Ton aufgenommen. Anhand dieser Aufnahmen konnten wir 62 Vogelarten nachweisen.",
+    "这份名录是对 **Bosque de Churumazú 和 El Palmeral 两片森林鸟类的初步调查**。2026 年 9 月 24 日至 10 月 27 日，我们在九个监听点采集了 990 小时的录音，从中确认了 62 种鸟类。",
   ],
   review: [
     "Cómo identificamos a las aves",
