@@ -57,6 +57,7 @@ Elaenia albiceps,no,Fío-Fío de Cresta Blanca,White-crested Elaenia,Tyrannidae
 Elaenia chiriquensis,no,Fío-Fío Menor,Lesser Elaenia,Tyrannidae
 Elaenia pallatangae,no,Fío-Fío Serrano,Sierran Elaenia,Tyrannidae
 Elliotomyia chionogaster,no,Colibrí de Vientre Blanco,White-bellied Hummingbird,Trochilidae
+Elliotomyia viridicauda,si,Colibrí Verde y Blanco,Green-and-white Hummingbird,Trochilidae
 Empidonax alnorum,no,Mosquerito de Alisos,Alder Flycatcher,Tyrannidae
 Entomodestes leucotis,si,Solitario de Oreja Blanca,White-eared Solitaire,Turdidae
 Eubucco versicolor,no,Barbudo Versicolor,Versicolored Barbet,Capitonidae
@@ -78,6 +79,7 @@ Malacoptila fulvogularis,si,Buco Listado de Negro,Black-streaked Puffbird,Buccon
 Megascops ingens,si,Lechuza Rojiza,Rufescent Screech-Owl,Strigidae
 Mionectes striaticollis,no,Mosquerito de Cuello Listado,Streak-necked Flycatcher,Tyrannidae
 Momotus aequatorialis,si,Relojero Andino,Andean Motmot,Momotidae
+Myiarchus cephalotes,si,Copetón de Filos Pálidos,Pale-edged Flycatcher,Tyrannidae
 Myiarchus tuberculifer,no,Copetón de Cresta Oscura,Dusky-capped Flycatcher,Tyrannidae
 Myioborus melanocephalus,si,Candelita de Anteojos,Spectacled Whitestart,Parulidae
 Myioborus miniatus,no,Candelita de Garganta Plomiza,Slate-throated Whitestart,Parulidae
@@ -103,7 +105,9 @@ Pheucticus chrysogaster,si,Picogrueso Dorado,Golden Grosbeak,Cardinalidae
 Pheugopedius coraya,si,Cucarachero Coraya,Coraya Wren,Troglodytidae
 Phylloscartes ventralis,no,Moscareta de Mejilla Moteada,Mottle-cheeked Tyrannulet,Tyrannidae
 Piaya cayana,no,Cuco Ardilla,Common Squirrel-Cuckoo,Cuculidae
+Picumnus dorbignyanus,si,Carpinterito Ocelado,Ocellated Piculet,Picidae
 Pionus tumultuosus,no,Loro Tumultuoso,Speckle-faced Parrot,Psittacidae
+Pipreola pulchra,si,Frutero Enmascarado,Masked Fruiteater,Cotingidae
 Piranga flava,no,Piranga Bermeja,Hepatic Tanager,Cardinalidae
 Piranga leucoptera,si,Piranga de Ala Blanca,White-winged Tanager,Cardinalidae
 Piranga rubra,no,Piranga Roja,Summer Tanager,Cardinalidae

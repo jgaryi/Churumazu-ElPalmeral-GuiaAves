@@ -580,6 +580,15 @@ window.AudiosCalidad = {
     "archivoRemoto": "https://xeno-canto.org/sounds/uploaded/JCOCXEEFTF/XC990073-Elliotomyia-chionogster.wav",
     "origen": "Urubamba District (near  Pachar), Urupampa pruwinsya, Qosqo, Peru"
   },
+  "Elliotomyia viridicauda": {
+    "anterior": "389762",
+    "id": "389762",
+    "calidad": "A",
+    "autor": "Dries Van de Loock",
+    "licencia": "CC BY-NC-SA 4.0",
+    "url_licencia": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "origen": "Inca Trail, Urubamba Valley, Peru"
+  },
   "Empidonax alnorum": {
     "anterior": "78890",
     "id": "93349",
@@ -789,6 +798,15 @@ window.AudiosCalidad = {
     "url_licencia": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
     "archivoRemoto": "https://xeno-canto.org/sounds/uploaded/FNIOJOZADD/XC296737-HighlandMotmot_Peru_060815_softcalls.mp3",
     "origen": "Oxapampa, Pasco, Peru"
+  },
+  "Myiarchus cephalotes": {
+    "anterior": "940210",
+    "id": "940210",
+    "calidad": "A",
+    "autor": "Jacob Wijpkema",
+    "licencia": "CC BY-NC-SA 4.0",
+    "url_licencia": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "origen": "Pampa Grande (near Palmasola), Florida, Santa Cruz, Bolivia"
   },
   "Myiarchus tuberculifer": {
     "anterior": "251156",
@@ -1049,6 +1067,15 @@ window.AudiosCalidad = {
     "url_licencia": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
     "archivoRemoto": "https://xeno-canto.org/sounds/uploaded/OOECIWCSWV/XC228150-Speckle-faced%20Parrot%20A%202340.mp3",
     "origen": "Villa Rica-Oxapampa road, Pasco, Peru"
+  },
+  "Pipreola pulchra": {
+    "anterior": "450256",
+    "id": "450256",
+    "calidad": "A",
+    "autor": "Gareth K.",
+    "licencia": "CC BY-NC-SA 4.0",
+    "url_licencia": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "origen": "Oxapampa, Pasco, Peru"
   },
   "Piranga flava": {
     "anterior": "88210",

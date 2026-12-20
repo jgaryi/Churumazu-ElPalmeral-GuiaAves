@@ -243,6 +243,10 @@ window.InventarioBosque = {
       categoria: "LC",
       url: "https://www.iucnredlist.org/species/22687509/264085962",
     },
+    "Elliotomyia viridicauda": {
+      categoria: "LC",
+      url: "https://www.iucnredlist.org/species/22687506/264085538",
+    },
     "Empidonax alnorum": {
       categoria: "LC",
       url: "https://www.iucnredlist.org/species/22699845/138007144",
@@ -326,6 +330,10 @@ window.InventarioBosque = {
     "Momotus aequatorialis": {
       categoria: "LC",
       url: "https://www.iucnredlist.org/species/22729189/264134107",
+    },
+    "Myiarchus cephalotes": {
+      categoria: "LC",
+      url: "https://www.iucnredlist.org/species/22700418/264318746",
     },
     "Myiarchus tuberculifer": {
       categoria: "LC",
@@ -424,9 +432,17 @@ window.InventarioBosque = {
       categoria: "LC",
       url: "https://www.iucnredlist.org/species/61418830/163878817",
     },
+    "Picumnus dorbignyanus": {
+      categoria: "LC",
+      url: "https://www.iucnredlist.org/species/22680742/264038668",
+    },
     "Pionus tumultuosus": {
       categoria: "LC",
       url: "https://www.iucnredlist.org/species/22727615/280998492",
+    },
+    "Pipreola pulchra": {
+      categoria: "LC",
+      url: "https://www.iucnredlist.org/species/22700800/280993171",
     },
     "Piranga flava": {
       categoria: "LC",

@@ -1322,6 +1322,19 @@
       "habitat": "shrubland"
     }
   },
+  "Elliotomyia viridicauda": {
+    "de": "Grünweißamazilie",
+    "zh": "绿尾蜂鸟",
+    "ebird": "https://ebird.org/species/gawhum1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/elliotomyia-viridicauda.webp",
+      "autor": "Thibaud Aronson",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/76965018",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "xc": "https://xeno-canto.org/389762"
+  },
   "Empidonax alnorum": {
     "de": "Erlenschnäppertyrann",
     "zh": "桤木纹霸鹟",
@@ -1790,6 +1803,19 @@
       "dieta": "invertivore",
       "habitat": "forest"
     }
+  },
+  "Myiarchus cephalotes": {
+    "de": "Andenschopftyrann",
+    "zh": "淡边蝇霸鹟",
+    "ebird": "https://ebird.org/species/paefly1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/myiarchus-cephalotes.webp",
+      "autor": "Thibaud Aronson",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/73655072",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "xc": "https://xeno-canto.org/940210"
   },
   "Myiarchus tuberculifer": {
     "de": "Schwarzkappen-Schopftyrann",
@@ -2338,6 +2364,18 @@
       "habitat": "forest"
     }
   },
+  "Picumnus dorbignyanus": {
+    "de": "Andenzwergspecht",
+    "zh": "眼斑姬啄木鸟",
+    "ebird": "https://ebird.org/species/ocepic2?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/picumnus-dorbignyanus.webp",
+      "autor": "Thibaud Aronson",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/99741770",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
   "Pionus tumultuosus": {
     "de": "Purpurstirnpapagei",
     "zh": "紫冠鹦哥",
@@ -2354,6 +2392,19 @@
       "dieta": "frugivore",
       "habitat": "forest"
     }
+  },
+  "Pipreola pulchra": {
+    "de": "Gelbbrustkotinga",
+    "zh": "花脸食果伞鸟",
+    "ebird": "https://ebird.org/species/masfru1?siteLanguage=es",
+    "foto": {
+      "archivo": "fotos/pipreola-pulchra.webp",
+      "autor": "Thibaud Aronson",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://www.inaturalist.org/photos/66719704",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "xc": "https://xeno-canto.org/450256"
   },
   "Piranga flava": {
     "de": "Zinnoberkardinal",
