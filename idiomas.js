@@ -54,8 +54,8 @@ window.TextosBosque = {
   palmeralStory: [
     "El Palmeral toma su nombre del basanco, una palmera que da alimento a aves y otros animales del bosque de neblina. Aquí se conservan diez hectáreas y se vuelven a plantar árboles nativos en zonas antes deforestadas. En las caminatas de interpretación, la historia del bosque se cuenta también mirando hacia arriba, desde el tronco de un basanco hasta las aves que se acercan a su copa.",
     "El Palmeral takes its name from the basanco, a palm that feeds birds and other cloud forest animals. Ten hectares are protected here, and native trees are being replanted on land that was once cleared. On a guided walk, look up from the trunk of a basanco to its crown: the birds that visit it can tell part of the forest’s story.",
-    "El Palmeral verdankt seinen Namen der Basanco-Palme, die Vögeln und anderen Tieren des Nebelwaldes Nahrung bietet. Hier werden zehn Hektar geschützt und auf ehemals gerodeten Flächen wieder heimische Bäume gepflanzt. Bei einer geführten Wanderung lohnt sich der Blick vom Stamm einer Basanco-Palme hinauf zu den Vögeln, die ihre Krone aufsuchen.",
-    "埃尔帕尔梅拉尔的名字来自当地称为 basanco 的棕榈树，它为云雾林中的鸟类和其他动物提供食物。这里保护着十公顷森林，人们也在曾经砍伐过的区域重新栽种本土树木。参加自然导览时，不妨沿着棕榈树干向上望去，看哪些鸟儿飞近树冠。",
+    "El Palmeral verdankt seinen Namen der Basanco-Palme, die Vögeln und anderen Tieren des Nebelwaldes Nahrung bietet. Hier werden zehn Hektar geschützt und auf ehemals gerodeten Flächen wieder heimische Bäume gepflanzt. Bei den geführten Wanderungen wird die Geschichte des Waldes auch mit dem Blick nach oben erzählt: vom Stamm einer Basanco-Palme bis zu den Vögeln, die ihre Krone aufsuchen.",
+    "埃尔帕尔梅拉尔的名字来自当地称为 basanco 的棕榈树，它为云雾林中的鸟类和其他动物提供食物。这里保护着十公顷森林，人们也在曾经砍伐过的区域重新栽种本土树木。在自然导览中，森林的故事也需要抬头来讲：从 basanco 棕榈的树干，一直讲到飞近树冠的鸟儿。",
   ],
   churuVisit: [
     "Conocer el Bosque de Churumazú",
@@ -125,7 +125,7 @@ window.TextosBosque = {
     "Una guía de las aves que se escuchan en estos bosques. Explora las especies y descubre en qué puntos quedó registrada cada una.",
     "Get to know the birds heard in these forests. Explore the species and find the listening points where each one was recorded.",
     "Lernen Sie die Vögel dieser Wälder kennen. Entdecken Sie die Arten und die Orte, an denen ihre Rufe und Gesänge aufgenommen wurden.",
-    "了解这片森林中能听到的鸟鸣，探索已确认的鸟种，查看每种鸟在哪些监测点有录音记录。",
+    "了解这两片森林中能听到的鸟鸣，探索已确认的鸟种，查看每种鸟在哪些监测点有录音记录。",
   ],
   explore: [
     "Explorar las aves",
@@ -213,7 +213,7 @@ window.TextosBosque = {
   mapNote: [
     "Acércate a los puntos para distinguirlos. Selecciona uno para ver qué especies tienen registros allí.",
     "Zoom in to separate nearby points. Select a point to see which species were recorded there.",
-    "Vergrößern Sie die Karte und wählen Sie einen Punkt, um die dort erfassten Arten zu sehen.",
+    "Vergrößern Sie die Karte, um nahe beieinanderliegende Punkte zu unterscheiden. Wählen Sie einen Punkt, um die dort erfassten Arten zu sehen.",
     "放大地图以区分邻近监测点。选择一个点即可查看该点记录的鸟种。",
   ],
   methodTitle: [
@@ -274,7 +274,7 @@ window.TextosBosque = {
     "De izquierda a derecha, el propietario del Bosque de Churumazú, Eduardo Jackson, y la propietaria de El Palmeral, Patricia Reyna Sánchez-Aizcorbe, junto a los cofundadores de Ecosonus, Jaqueline Garcia Yi y Hendrik Walcher.",
     "From left to right, the owner of Bosque de Churumazú, Eduardo Jackson, and the owner of El Palmeral, Patricia Reyna Sánchez-Aizcorbe, with the co-founders of Ecosonus, Jaqueline Garcia Yi and Hendrik Walcher.",
     "Von links nach rechts: der Eigentümer des Bosque de Churumazú, Eduardo Jackson, und die Eigentümerin von El Palmeral, Patricia Reyna Sánchez-Aizcorbe, mit den Mitgründern von Ecosonus, Jaqueline Garcia Yi und Hendrik Walcher.",
-    "从左到右：Bosque de Churumazú 的林地主 Eduardo Jackson、El Palmeral 的林地主 Patricia Reyna Sánchez-Aizcorbe，以及 Ecosonus 的联合创始人 Jaqueline Garcia Yi 和 Hendrik Walcher。",
+    "从左到右：Bosque de Churumazú 的所有者 Eduardo Jackson、El Palmeral 的所有者 Patricia Reyna Sánchez-Aizcorbe，以及 Ecosonus 的联合创始人 Jaqueline Garcia Yi 和 Hendrik Walcher。",
   ],
   followupLabel: [
     "Seguimiento",
@@ -321,8 +321,8 @@ window.TextosBosque = {
   inventoryIntro: [
     "Este inventario es una **evaluación inicial de las aves del Bosque de Churumazú y El Palmeral**. Entre el 24 de septiembre y el 27 de octubre de 2026, reunimos 990 horas de grabación en nueve puntos de escucha. A partir de esas grabaciones, confirmamos la presencia de 66 especies de aves.",
     "This inventory is an **initial assessment of the birds of Bosque de Churumazú and El Palmeral**. Between 24 September and 27 October 2026, we collected 990 hours of recordings at nine listening points. From those recordings, we confirmed the presence of 66 bird species.",
-    "Dieses Inventar ist eine **erste Bestandsaufnahme der Vogelwelt im Bosque de Churumazú und in El Palmeral**. Vom 24. September bis zum 27. Oktober 2026 haben wir an neun Standorten insgesamt 990 Stunden Ton aufgenommen. Anhand dieser Aufnahmen konnten wir 66 Vogelarten nachweisen.",
-    "这份名录是对 **Bosque de Churumazú 和 El Palmeral 两片森林鸟类的初步调查**。2026 年 9 月 24 日至 10 月 27 日，我们在九个监听点采集了 990 小时的录音，从中确认了 66 种鸟类。",
+    "Dieses Inventar ist eine **erste Bestandsaufnahme der Vogelwelt im Bosque de Churumazú und in El Palmeral**. Vom 24. September bis zum 27. Oktober 2026 haben wir an neun Aufnahmepunkten insgesamt 990 Stunden Ton aufgenommen. Anhand dieser Aufnahmen konnten wir 66 Vogelarten nachweisen.",
+    "这份名录是对 **Bosque de Churumazú 和 El Palmeral 两片森林鸟类的初步调查**。2026 年 9 月 24 日至 10 月 27 日，我们在九个监测点采集了 990 小时的录音，从中确认了 66 种鸟类。",
   ],
   review: [
     "Cómo identificamos a las aves",
@@ -345,8 +345,8 @@ window.TextosBosque = {
   reviewResults: [
     "Escuchamos 664 fragmentos y en 77 pudimos confirmar qué especie se oía. En la ficha de cada ave encontrarás únicamente sus registros confirmados, con su fecha, hora y punto de escucha. Si la ficha muestra un solo punto, ese es el lugar donde logramos identificar al ave durante el monitoreo. El ave también pudo estar en otros puntos y pasar inadvertida para los modelos si su canto se oía débil o se mezclaba con otros sonidos del bosque.",
     "We listened to 664 clips and could confirm which species was calling in 77 of them. Each bird’s account lists only its confirmed records, with the date, time and listening point. If the account shows a single point, that is where we were able to identify the bird during monitoring. The bird may also have been at other points, where its song could have been too faint or mixed with other forest sounds for the models to pick it up.",
-    "Wir haben 664 Ausschnitte angehört. In 77 davon konnten wir bestätigen, welche Art zu hören war. In jedem Artporträt stehen nur die bestätigten Nachweise mit Datum, Uhrzeit und Aufnahmeort. Ist nur ein Ort aufgeführt, konnten wir den Vogel während der Erfassung dort bestimmen. Er kann auch an anderen Orten gewesen sein. War sein Gesang dort leise oder vermischte er sich mit anderen Waldgeräuschen, konnten die Modelle ihn überhören.",
-    "我们聆听了 664 个片段，在其中 77 个片段中确认了发声的鸟种。每种鸟的档案只列出经过确认的记录，并注明日期、时间和监听点。如果档案只列出一个监听点，那就是我们在此次监测中确认听到这种鸟的地方。它也可能出现在其他监听点，只是鸣声较弱，或混杂在其他森林声音中，模型没有识别出来。",
+    "Wir haben 664 Ausschnitte angehört. In 77 davon konnten wir bestätigen, welche Art zu hören war. In jedem Artporträt stehen nur die bestätigten Nachweise mit Datum, Uhrzeit und Aufnahmepunkt. Ist nur ein Aufnahmepunkt aufgeführt, konnten wir den Vogel während der Erfassung dort bestimmen. Er kann auch an anderen Aufnahmepunkten gewesen sein. War sein Gesang dort leise oder vermischte er sich mit anderen Waldgeräuschen, konnten die Modelle ihn überhören.",
+    "我们聆听了 664 个片段，在其中 77 个片段中确认了发声的鸟种。每种鸟的档案只列出经过确认的记录，并注明日期、时间和监测点。如果档案只列出一个监测点，那就是我们在此次监测中确认听到这种鸟的地方。它也可能出现在其他监测点，只是鸣声较弱，或混杂在其他森林声音中，模型没有识别出来。",
   ],
   followUpText: [
     "Planeamos repetir el monitoreo acústico en **distintas épocas del año** para comparar qué especies se escuchan en cada época y ampliar esta primera evaluación.",
@@ -533,7 +533,7 @@ window.TextosBosque = {
   invertivore: [
     "Invertebrados terrestres",
     "Terrestrial invertebrates",
-    "Landwirbellose",
+    "Wirbellose an Land",
     "陆生无脊椎动物",
   ],
   frugivore: ["Frutos", "Fruit", "Früchte", "果实"],
