@@ -271,10 +271,10 @@ window.TextosBosque = {
     "四个人在森林的棕榈树间合影。",
   ],
   teamCaption: [
-    "El propietario del Bosque de Churumazú, Eduardo Jackson, y la propietaria de El Palmeral, Patricia Reyna Sánchez-Aizcorbe, junto a los cofundadores de Ecosonus, Jaqueline Garcia Yi y Hendrik Walcher.",
-    "The owners of Bosque de Churumazú and El Palmeral with the co-founders of Ecosonus.",
-    "Der Eigentümer des Bosque de Churumazú und die Eigentümerin von El Palmeral mit den Mitgründern von Ecosonus.",
-    "Bosque de Churumazú 和 El Palmeral 的两位林地主与 Ecosonus 的联合创始人合影。",
+    "De izquierda a derecha, el propietario del Bosque de Churumazú, Eduardo Jackson, y la propietaria de El Palmeral, Patricia Reyna Sánchez-Aizcorbe, junto a los cofundadores de Ecosonus, Jaqueline Garcia Yi y Hendrik Walcher.",
+    "From left to right, the owner of Bosque de Churumazú, Eduardo Jackson, and the owner of El Palmeral, Patricia Reyna Sánchez-Aizcorbe, with the co-founders of Ecosonus, Jaqueline Garcia Yi and Hendrik Walcher.",
+    "Von links nach rechts: der Eigentümer des Bosque de Churumazú, Eduardo Jackson, und die Eigentümerin von El Palmeral, Patricia Reyna Sánchez-Aizcorbe, mit den Mitgründern von Ecosonus, Jaqueline Garcia Yi und Hendrik Walcher.",
+    "从左到右：Bosque de Churumazú 的林地主 Eduardo Jackson、El Palmeral 的林地主 Patricia Reyna Sánchez-Aizcorbe，以及 Ecosonus 的联合创始人 Jaqueline Garcia Yi 和 Hendrik Walcher。",
   ],
   followupLabel: [
     "Seguimiento",
@@ -343,10 +343,10 @@ window.TextosBosque = {
     "为了核实这些判断，我们聆听了**录音片段**。每个片段都是从录音中截取的一小段，既能听到鸟鸣，也能听到周围森林的声音。我们挑选了两种模型判断为同一鸟种的片段，也挑选了其中一个模型给某个鸟种打出高分的片段。",
   ],
   reviewResults: [
-    "Escuchamos 525 fragmentos y en 278 pudimos confirmar qué especie se oía. En la ficha de cada ave encontrarás únicamente sus registros confirmados, con su fecha, hora y punto de escucha. Si la ficha muestra un solo punto, ese es el lugar donde logramos identificar al ave durante el monitoreo. El ave también pudo estar en otros puntos y pasar inadvertida para los modelos si su canto se oía débil o se mezclaba con otros sonidos del bosque.",
-    "We listened to 525 clips and could confirm which species was calling in 278 of them. Each bird’s account lists only its confirmed records, with the date, time and listening point. If the account shows a single point, that is where we were able to identify the bird during monitoring. The bird may also have been at other points, where its song could have been too faint or mixed with other forest sounds for the models to pick it up.",
-    "Wir haben 525 Ausschnitte angehört. In 278 davon konnten wir bestätigen, welche Art zu hören war. In jedem Artporträt stehen nur die bestätigten Nachweise mit Datum, Uhrzeit und Aufnahmeort. Ist nur ein Ort aufgeführt, konnten wir den Vogel während der Erfassung dort bestimmen. Er kann auch an anderen Orten gewesen sein. War sein Gesang dort leise oder vermischte er sich mit anderen Waldgeräuschen, konnten die Modelle ihn überhören.",
-    "我们聆听了 525 个片段，在其中 278 个片段中确认了发声的鸟种。每种鸟的档案只列出经过确认的记录，并注明日期、时间和监听点。如果档案只列出一个监听点，那就是我们在此次监测中确认听到这种鸟的地方。它也可能出现在其他监听点，只是鸣声较弱，或混杂在其他森林声音中，模型没有识别出来。",
+    "Escuchamos 664 fragmentos y en 77 pudimos confirmar qué especie se oía. En la ficha de cada ave encontrarás únicamente sus registros confirmados, con su fecha, hora y punto de escucha. Si la ficha muestra un solo punto, ese es el lugar donde logramos identificar al ave durante el monitoreo. El ave también pudo estar en otros puntos y pasar inadvertida para los modelos si su canto se oía débil o se mezclaba con otros sonidos del bosque.",
+    "We listened to 664 clips and could confirm which species was calling in 77 of them. Each bird’s account lists only its confirmed records, with the date, time and listening point. If the account shows a single point, that is where we were able to identify the bird during monitoring. The bird may also have been at other points, where its song could have been too faint or mixed with other forest sounds for the models to pick it up.",
+    "Wir haben 664 Ausschnitte angehört. In 77 davon konnten wir bestätigen, welche Art zu hören war. In jedem Artporträt stehen nur die bestätigten Nachweise mit Datum, Uhrzeit und Aufnahmeort. Ist nur ein Ort aufgeführt, konnten wir den Vogel während der Erfassung dort bestimmen. Er kann auch an anderen Orten gewesen sein. War sein Gesang dort leise oder vermischte er sich mit anderen Waldgeräuschen, konnten die Modelle ihn überhören.",
+    "我们聆听了 664 个片段，在其中 77 个片段中确认了发声的鸟种。每种鸟的档案只列出经过确认的记录，并注明日期、时间和监听点。如果档案只列出一个监听点，那就是我们在此次监测中确认听到这种鸟的地方。它也可能出现在其他监听点，只是鸣声较弱，或混杂在其他森林声音中，模型没有识别出来。",
   ],
   followUpText: [
     "Planeamos repetir el monitoreo acústico en **distintas épocas del año** para comparar qué especies se escuchan en cada época y ampliar esta primera evaluación.",
